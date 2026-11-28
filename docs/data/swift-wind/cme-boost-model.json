@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-28T07:59:36Z",
+  "updated_at": "2026-11-28T17:39:23Z",
   "model": "SWIFT CME Wind Boost Learner",
   "definition": "observed_delta_v = max(0, post_arrival_peak_speed - pre_arrival_median_speed)",
   "windows": {
     "pre_baseline": "arrival-12h to arrival-3h median",
     "post_peak": "arrival to arrival+18h max"
   },
-  "sample_count": 69,
+  "sample_count": 71,
   "global": {
-    "intercept": 81.7224,
-    "speed_geometry_slope": 0.12055,
+    "intercept": 95.6541,
+    "speed_geometry_slope": 0.086766,
     "formula": "delta_v = class_median*0.55 + max(0, intercept + slope*(speed-500)*geometry)*0.45"
   },
   "by_impact_class": {
     "ENLIL-HIT": {
-      "count": 3,
-      "median_delta_v": 85.47,
-      "mean_delta_v": 73.74,
+      "count": 4,
+      "median_delta_v": 110.61,
+      "mean_delta_v": 114.11,
       "default_used": false
     },
     "CORE-HIT": {
@@ -1410,8 +1410,8 @@
       "latitude": -46.0,
       "angular_separation": 86.53,
       "baseline_speed": 307.3,
-      "post_peak_speed": 396.03,
-      "observed_delta_v": 88.73,
+      "post_peak_speed": 399.53,
+      "observed_delta_v": 92.23,
       "pre_count": 541,
       "post_count": 1081
     },
@@ -1498,10 +1498,10 @@
       "latitude": -5.0,
       "angular_separation": 70.08,
       "baseline_speed": 316.31,
-      "post_peak_speed": 445.55,
-      "observed_delta_v": 129.24,
+      "post_peak_speed": 516.53,
+      "observed_delta_v": 200.22,
       "pre_count": 540,
-      "post_count": 723
+      "post_count": 1085
     },
     {
       "id": "2026-11-26T03:48:00-CME-001",
@@ -1519,11 +1519,11 @@
       "longitude": -90.0,
       "latitude": -2.0,
       "angular_separation": 90.0,
-      "baseline_speed": 327.44,
-      "post_peak_speed": 444.36,
-      "observed_delta_v": 116.92,
+      "baseline_speed": 327.38,
+      "post_peak_speed": 638.12,
+      "observed_delta_v": 310.74,
       "pre_count": 540,
-      "post_count": 457
+      "post_count": 1041
     },
     {
       "id": "2026-11-21T20:24:00-CME-001",
@@ -1541,11 +1541,11 @@
       "longitude": 0.0,
       "latitude": 48.0,
       "angular_separation": 48.0,
-      "baseline_speed": 332.66,
-      "post_peak_speed": 444.36,
-      "observed_delta_v": 111.7,
+      "baseline_speed": 332.7,
+      "post_peak_speed": 638.12,
+      "observed_delta_v": 305.42,
       "pre_count": 540,
-      "post_count": 356
+      "post_count": 940
     },
     {
       "id": "2026-11-26T05:48:00-CME-001",
@@ -1563,11 +1563,55 @@
       "longitude": -68.0,
       "latitude": 0.0,
       "angular_separation": 68.0,
-      "baseline_speed": 339.13,
-      "post_peak_speed": 444.36,
-      "observed_delta_v": 105.23,
+      "baseline_speed": 339.34,
+      "post_peak_speed": 638.12,
+      "observed_delta_v": 298.78,
       "pre_count": 540,
-      "post_count": 292
+      "post_count": 876
+    },
+    {
+      "id": "2026-11-25T03:53:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "ENLIL-HIT",
+      "earth_candidate": true,
+      "confidence": 1.0,
+      "geometry_multiplier": 1.0,
+      "t0": "2026-11-25T03:53:00Z",
+      "arrival_time": "2026-11-28T11:00:00Z",
+      "transit_hours": 79.12,
+      "speed": 287.0,
+      "effective_speed": 287.0,
+      "half_angle": 13.0,
+      "longitude": -15.0,
+      "latitude": -8.0,
+      "angular_separation": 16.96,
+      "baseline_speed": 402.91,
+      "post_peak_speed": 638.12,
+      "observed_delta_v": 235.21,
+      "pre_count": 542,
+      "post_count": 396
+    },
+    {
+      "id": "2026-11-26T16:00:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "MISS",
+      "earth_candidate": false,
+      "confidence": 0.02,
+      "geometry_multiplier": 0.0,
+      "t0": "2026-11-26T16:00:00Z",
+      "arrival_time": "2026-11-28T13:06:52Z",
+      "transit_hours": 45.11,
+      "speed": 829.0,
+      "effective_speed": 207.2,
+      "half_angle": 10.0,
+      "longitude": -81.0,
+      "latitude": 21.0,
+      "angular_separation": 81.6,
+      "baseline_speed": 415.24,
+      "post_peak_speed": 638.12,
+      "observed_delta_v": 222.88,
+      "pre_count": 541,
+      "post_count": 269
     }
   ]
 }
