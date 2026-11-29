@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T17:31:46.077868+00:00",
-  "stamp": "2026-11-29T1700Z",
+  "generated_at": "2026-11-29T23:51:15.481880+00:00",
+  "stamp": "2026-11-29T2300Z",
   "source": "NASA DONKI",
   "startDate": "2026-11-15",
   "endDate": "2026-11-29",
@@ -9,12 +9,12 @@
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 121,
+  "total_count": 125,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CMEAnalysis?startDate=2026-11-15&endDate=2026-11-29&api_key=NASA_API_KEY",
-      "count": 48,
+      "count": 49,
       "data": [
         {
           "catalog": "M2M_CATALOG",
@@ -1167,6 +1167,30 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49865/-1",
           "submissionTime": "2026-11-29T17:03Z",
           "versionId": 1
+        },
+        {
+          "catalog": "M2M_CATALOG",
+          "isMostAccurate": true,
+          "time21_5": "2026-11-29T14:16Z",
+          "latitude": -20.0,
+          "longitude": 147.0,
+          "halfAngle": 14.0,
+          "speed": 430.0,
+          "type": "S",
+          "associatedCMEID": "2026-11-29T06:09:00-CME-001",
+          "associatedCMEstartTime": "2026-11-29T06:09Z",
+          "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49868/-1",
+          "featureCode": "LE",
+          "dataLevel": "0",
+          "measurementTechnique": "SWPC_CAT",
+          "imageType": "running difference",
+          "tilt": null,
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 12.2,
+          "note": "Triangulation between GOES CCOR-1 and STEREO A COR2.",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49869/-1",
+          "submissionTime": "2026-11-29T18:08Z",
+          "versionId": 1
         }
       ],
       "error": null
@@ -1174,7 +1198,7 @@
     "cme": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-11-15&endDate=2026-11-29&api_key=NASA_API_KEY",
-      "count": 73,
+      "count": 76,
       "data": [
         {
           "activityID": "2026-11-15T04:38:00-CME-001",
@@ -6623,6 +6647,128 @@
           "versionId": 1
         },
         {
+          "activityID": "2026-11-29T02:09:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-11-29T02:09Z",
+          "instruments": [
+            {
+              "displayName": "STEREO A: SECCHI/COR2"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "CME observed to the SW only in STEREO A COR2; not observed in GOES CCOR-1, and not observed in SOHO LASCO C2/C3 due to a real time data gap beginning at 2026-11-29T01:42Z. The source is likely far-sided and unclear, only potentially visible as a single frame of west limb prominence brightening in STEREO A EUVI 304 at 2026-11-29T01:15Z, with another similar brightening at 2026-11-29T02:45Z though past the first CME observation. However, gaps in STEREO A COR2 coverage at the start of this event complicate tracking of source timing with observed leading edge, and 02:09Z could be too early.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Brightening"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-11-29T09:26Z",
+              "latitude": -18.0,
+              "longitude": null,
+              "halfAngle": 10.0,
+              "speed": 460.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "STEREO A plane-of-sky, taken at W162.0 with STEREO A at W72.0. Half width is slightly less than 10 degrees.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 12.6,
+              "tilt": null,
+              "submissionTime": "2026-11-29T17:45Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49867/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49866/-1",
+          "submissionTime": "2026-11-29T17:43Z",
+          "versionId": 1
+        },
+        {
+          "activityID": "2026-11-29T06:09:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-11-29T06:09Z",
+          "instruments": [
+            {
+              "displayName": "STEREO A: SECCHI/COR2"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "CME to the SW in STEREO A COR2 and GOES CCOR-1, not observed in SOHO LASCO C2/C3 due to a real time data gap beginning at 2026-11-29T01:42Z. The source is unclear; it may be observed as prominence brightening on the W limb of STEREO A EUVI 304 starting 2026-11-29T05:45Z, but that appears related to the larger filament responsible for CME 2026-11-29T06:23Z rather than a separate event.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Brightening"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-11-29T14:16Z",
+              "latitude": -20.0,
+              "longitude": 147.0,
+              "halfAngle": 14.0,
+              "speed": 430.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "SWPC_CAT",
+              "note": "Triangulation between GOES CCOR-1 and STEREO A COR2.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 12.2,
+              "tilt": null,
+              "submissionTime": "2026-11-29T18:08Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49869/-1",
+              "enlilList": [
+                {
+                  "modelCompletionTime": "2026-11-29T18:21Z",
+                  "au": 2.0,
+                  "estimatedShockArrivalTime": null,
+                  "isEarthGB": false,
+                  "isEarthMinorImpact": false,
+                  "rmin_re": null,
+                  "kp_18": null,
+                  "kp_90": null,
+                  "kp_135": null,
+                  "kp_180": null,
+                  "estimatedDuration": null,
+                  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49870/-1",
+                  "impactList": [],
+                  "cmeIDs": [
+                    "2026-11-29T06:09:00-CME-001"
+                  ]
+                }
+              ]
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49868/-1",
+          "submissionTime": "2026-11-29T18:05Z",
+          "versionId": 1
+        },
+        {
           "activityID": "2026-11-29T06:23:00-CME-001",
           "catalog": "M2M_CATALOG",
           "startTime": "2026-11-29T06:23Z",
@@ -6704,6 +6850,54 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49860/-1",
           "submissionTime": "2026-11-29T17:02Z",
           "versionId": 2
+        },
+        {
+          "activityID": "2026-11-29T18:30:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-11-29T18:30Z",
+          "instruments": [
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "CME first seen to the NW by GOES CCOR-1 beginning at 2026-11-29T18:30Z. This CME is not seen in STEREO A COR2 due to a data gap beginning at 2026-11-29T17:53Z and is blocked by the pylon in SOHO LASCO C3. The source of this event is likely far sided and can be seen as field line opening beyond the NW limb in SDO AIA 171 beginning at approx. 2026-11-29T17:20Z.",
+          "morphologyKeywords": [],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-11-30T01:25Z",
+              "latitude": 39.0,
+              "longitude": null,
+              "halfAngle": 26.0,
+              "speed": 454.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "Plane-of-sky using a longitude of W90 due to far sided source location and lack of STEREO A COR2 to triangulate.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 8.3,
+              "tilt": null,
+              "submissionTime": "2026-11-29T21:54Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49872/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49871/-1",
+          "submissionTime": "2026-11-29T21:52Z",
+          "versionId": 1
         }
       ],
       "error": null
