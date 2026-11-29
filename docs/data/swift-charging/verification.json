@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T23:47:06Z",
-  "model": "SWIFT-RB-ELECTRON-v0.2-4b26128c42|SWIFT-CHARGE-v0.2-3d7afd2ab7",
+  "updated_at": "2026-11-29T07:41:25Z",
+  "model": "SWIFT-RB-ELECTRON-v0.2-b9862faadb|SWIFT-CHARGE-v0.2-3d7afd2ab7",
   "observation_rule": "Only docs/data/swift-charging/observed.json rows are verification truth; model outputs are never self-scored.",
   "nominal_lead_skill": {
     "surface": [
@@ -54,13 +54,13 @@
     "nominal_lead_skill": [
       {
         "nominal_lead_hours": 24,
-        "count": 71,
+        "count": 74,
         "status": "verified",
-        "mae_dex": 0.9513,
-        "bias_dex": -0.244,
-        "rmse_dex": 1.2269,
-        "hit_rate_factor2": 18.3,
-        "hit_rate_factor3": 39.4
+        "mae_dex": 0.937,
+        "bias_dex": -0.2584,
+        "rmse_dex": 1.2081,
+        "hit_rate_factor2": 17.6,
+        "hit_rate_factor3": 37.8
       },
       {
         "nominal_lead_hours": 48,
@@ -723,6 +723,33 @@
           "observed": 62.235816955566406,
           "error_dex": -0.03665,
           "ratio": 0.91907
+        },
+        {
+          "issued_at": "2026-11-27T23:33:48Z",
+          "target_time": "2026-11-29T02:33:48Z",
+          "lead_hours": 27,
+          "predicted": 35.3535,
+          "observed": 217.68246459960938,
+          "error_dex": -0.78939,
+          "ratio": 0.16241
+        },
+        {
+          "issued_at": "2026-11-28T08:01:04Z",
+          "target_time": "2026-11-29T05:01:04Z",
+          "lead_hours": 21,
+          "predicted": 78.2321,
+          "observed": 245.65147399902344,
+          "error_dex": -0.49693,
+          "ratio": 0.31847
+        },
+        {
+          "issued_at": "2026-11-28T08:01:04Z",
+          "target_time": "2026-11-29T08:01:04Z",
+          "lead_hours": 24,
+          "predicted": 98.2318,
+          "observed": 317.6391296386719,
+          "error_dex": -0.50968,
+          "ratio": 0.30926
         }
       ],
       "48h": [
