@@ -1,45 +1,21 @@
 {
-  "generated_at": "2026-11-29T23:51:15.481880+00:00",
-  "stamp": "2026-11-29T2300Z",
+  "generated_at": "2026-11-30T07:20:27.500867+00:00",
+  "stamp": "2026-11-30T0700Z",
   "source": "NASA DONKI",
-  "startDate": "2026-11-15",
-  "endDate": "2026-11-29",
+  "startDate": "2026-11-16",
+  "endDate": "2026-11-30",
   "fetch_days": 14,
   "retention_days": 14,
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 125,
+  "total_count": 120,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
-      "url": "https://api.nasa.gov/DONKI/CMEAnalysis?startDate=2026-11-15&endDate=2026-11-29&api_key=NASA_API_KEY",
-      "count": 49,
+      "url": "https://api.nasa.gov/DONKI/CMEAnalysis?startDate=2026-11-16&endDate=2026-11-30&api_key=NASA_API_KEY",
+      "count": 48,
       "data": [
-        {
-          "catalog": "M2M_CATALOG",
-          "isMostAccurate": true,
-          "time21_5": "2026-11-15T21:57Z",
-          "latitude": 1.0,
-          "longitude": 155.0,
-          "halfAngle": 12.0,
-          "speed": 981.0,
-          "type": "C",
-          "associatedCMEID": "2026-11-15T18:38:00-CME-001",
-          "associatedCMEstartTime": "2026-11-15T18:38Z",
-          "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49579/-1",
-          "featureCode": "LE",
-          "dataLevel": "0",
-          "measurementTechnique": "SWPC_CAT",
-          "imageType": "running difference",
-          "tilt": null,
-          "minorHalfWidth": null,
-          "speedMeasuredAtHeight": 9.8,
-          "note": "Measurement based on the approximate source longitude.",
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49580/-1",
-          "submissionTime": "2026-11-15T20:32Z",
-          "versionId": 1
-        },
         {
           "catalog": "M2M_CATALOG",
           "isMostAccurate": true,
@@ -1197,290 +1173,9 @@
     },
     "cme": {
       "ok": true,
-      "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-11-15&endDate=2026-11-29&api_key=NASA_API_KEY",
-      "count": 76,
+      "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-11-16&endDate=2026-11-30&api_key=NASA_API_KEY",
+      "count": 72,
       "data": [
-        {
-          "activityID": "2026-11-15T04:38:00-CME-001",
-          "catalog": "M2M_CATALOG",
-          "startTime": "2026-11-15T04:38Z",
-          "instruments": [
-            {
-              "displayName": "STEREO A: SECCHI/COR2"
-            }
-          ],
-          "sourceLocation": "",
-          "activeRegionNum": null,
-          "note": "This CME is visible to the west in STEREO A COR2 imagery only. The source is likely far-sided as there are no corresponding source signatures on the Earth or STEREO-facing disk around the time of this event.",
-          "morphologyKeywords": [],
-          "sourceSignatureKeywords": [],
-          "generalNoteKeywords": [],
-          "cmeAnalyses": [
-            {
-              "isMostAccurate": true,
-              "levelOfData": 0,
-              "time21_5": "2026-11-15T10:59Z",
-              "latitude": 4.0,
-              "longitude": null,
-              "halfAngle": 24.0,
-              "speed": 530.0,
-              "type": "C",
-              "featureCode": "LE",
-              "imageType": "running difference",
-              "measurementTechnique": "Plane-of-sky",
-              "note": "A plane-of-sky measurement was made using a longitude of 161 degrees due to the far-sided and therefore unknown source location.",
-              "minorHalfWidth": null,
-              "speedMeasuredAtHeight": 11.5,
-              "tilt": null,
-              "submissionTime": "2026-11-15T14:42Z",
-              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49571/-1",
-              "enlilList": []
-            }
-          ],
-          "linkedEvents": null,
-          "sentNotifications": null,
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49570/-1",
-          "submissionTime": "2026-11-15T14:41Z",
-          "versionId": 1
-        },
-        {
-          "activityID": "2026-11-15T09:00:00-CME-001",
-          "catalog": "M2M_CATALOG",
-          "startTime": "2026-11-15T09:00Z",
-          "instruments": [
-            {
-              "displayName": "SOHO: LASCO/C2"
-            },
-            {
-              "displayName": "SOHO: LASCO/C3"
-            },
-            {
-              "displayName": "GOES: CCOR-1"
-            }
-          ],
-          "sourceLocation": "",
-          "activeRegionNum": null,
-          "note": "This CME is visible to the northeast in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. The source is likely related to a far-sided filament eruption observed over the northeast limb in SDO AIA 171/304 and GOES SUVI 171/284/304 imagery which lifts-off around 2026-11-15T08:00Z.",
-          "morphologyKeywords": [],
-          "sourceSignatureKeywords": [
-            "Filament eruption"
-          ],
-          "generalNoteKeywords": [],
-          "cmeAnalyses": [
-            {
-              "isMostAccurate": true,
-              "levelOfData": 0,
-              "time21_5": "2026-11-15T20:55Z",
-              "latitude": 40.0,
-              "longitude": null,
-              "halfAngle": 12.0,
-              "speed": 303.0,
-              "type": "S",
-              "featureCode": "LE",
-              "imageType": "running difference",
-              "measurementTechnique": "Plane-of-sky",
-              "note": "A plane-of-sky measurement was made using a longitude of -90 degrees due to the far-sided and therefore unknown source location.",
-              "minorHalfWidth": null,
-              "speedMeasuredAtHeight": 6.9,
-              "tilt": null,
-              "submissionTime": "2026-11-15T14:45Z",
-              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49573/-1",
-              "enlilList": []
-            }
-          ],
-          "linkedEvents": null,
-          "sentNotifications": null,
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49572/-1",
-          "submissionTime": "2026-11-15T14:44Z",
-          "versionId": 1
-        },
-        {
-          "activityID": "2026-11-15T12:09:00-CME-001",
-          "catalog": "M2M_CATALOG",
-          "startTime": "2026-11-15T12:09Z",
-          "instruments": [
-            {
-              "displayName": "STEREO A: SECCHI/COR2"
-            }
-          ],
-          "sourceLocation": "",
-          "activeRegionNum": null,
-          "note": "This CME is visible to the west in STEREO A COR2 imagery only. The source is likely far-sided as there are no corresponding source signatures on the Earth or STEREO-facing disk around the time of this event.",
-          "morphologyKeywords": [],
-          "sourceSignatureKeywords": [],
-          "generalNoteKeywords": [],
-          "cmeAnalyses": [
-            {
-              "isMostAccurate": true,
-              "levelOfData": 0,
-              "time21_5": "2026-11-15T22:24Z",
-              "latitude": 2.0,
-              "longitude": null,
-              "halfAngle": 19.0,
-              "speed": 316.0,
-              "type": "S",
-              "featureCode": "LE",
-              "imageType": "running difference",
-              "measurementTechnique": "Plane-of-sky",
-              "note": "A plane-of-sky measurement was made using a longitude of 161 degrees due to the far-sided and therefore unknown source location.",
-              "minorHalfWidth": null,
-              "speedMeasuredAtHeight": 7.1,
-              "tilt": null,
-              "submissionTime": "2026-11-15T18:30Z",
-              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49576/-1",
-              "enlilList": []
-            }
-          ],
-          "linkedEvents": null,
-          "sentNotifications": null,
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49575/-1",
-          "submissionTime": "2026-11-15T18:28Z",
-          "versionId": 1
-        },
-        {
-          "activityID": "2026-11-15T15:12:00-CME-001",
-          "catalog": "M2M_CATALOG",
-          "startTime": "2026-11-15T15:12Z",
-          "instruments": [
-            {
-              "displayName": "SOHO: LASCO/C2"
-            },
-            {
-              "displayName": "SOHO: LASCO/C3"
-            },
-            {
-              "displayName": "GOES: CCOR-1"
-            }
-          ],
-          "sourceLocation": "",
-          "activeRegionNum": null,
-          "note": "This CME is visible to the east in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. The source is likely far-sided as there are no corresponding source signatures on the Earth-facing disk around the time of this event.",
-          "morphologyKeywords": [],
-          "sourceSignatureKeywords": [],
-          "generalNoteKeywords": [],
-          "cmeAnalyses": [
-            {
-              "isMostAccurate": true,
-              "levelOfData": 0,
-              "time21_5": "2026-11-16T03:03Z",
-              "latitude": -9.0,
-              "longitude": null,
-              "halfAngle": 10.0,
-              "speed": 296.0,
-              "type": "S",
-              "featureCode": "LE",
-              "imageType": "running difference",
-              "measurementTechnique": "Plane-of-sky",
-              "note": "A plane-of-sky measurement was made using a longitude of -90 degrees due to the far-sided and therefore unknown source location.",
-              "minorHalfWidth": null,
-              "speedMeasuredAtHeight": 5.9,
-              "tilt": null,
-              "submissionTime": "2026-11-15T18:32Z",
-              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49578/-1",
-              "enlilList": []
-            }
-          ],
-          "linkedEvents": null,
-          "sentNotifications": null,
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49577/-1",
-          "submissionTime": "2026-11-15T18:31Z",
-          "versionId": 1
-        },
-        {
-          "activityID": "2026-11-15T18:38:00-CME-001",
-          "catalog": "M2M_CATALOG",
-          "startTime": "2026-11-15T18:38Z",
-          "instruments": [
-            {
-              "displayName": "STEREO A: SECCHI/COR2"
-            }
-          ],
-          "sourceLocation": "S15W155",
-          "activeRegionNum": null,
-          "note": "This CME is visible to the northwest in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. The source is likely related to an eruption centered at approximately S15W155 as seen in STEREO A EUVI 195/304 imagery starting around 2026-11-15T18:00Z.",
-          "morphologyKeywords": [],
-          "sourceSignatureKeywords": [
-            "Brightening"
-          ],
-          "generalNoteKeywords": [],
-          "cmeAnalyses": [
-            {
-              "isMostAccurate": true,
-              "levelOfData": 0,
-              "time21_5": "2026-11-15T21:57Z",
-              "latitude": 1.0,
-              "longitude": 155.0,
-              "halfAngle": 12.0,
-              "speed": 981.0,
-              "type": "C",
-              "featureCode": "LE",
-              "imageType": "running difference",
-              "measurementTechnique": "SWPC_CAT",
-              "note": "Measurement based on the approximate source longitude.",
-              "minorHalfWidth": null,
-              "speedMeasuredAtHeight": 9.8,
-              "tilt": null,
-              "submissionTime": "2026-11-15T20:32Z",
-              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49580/-1",
-              "enlilList": [
-                {
-                  "modelCompletionTime": "2026-11-15T20:46Z",
-                  "au": 2.0,
-                  "estimatedShockArrivalTime": null,
-                  "isEarthGB": false,
-                  "isEarthMinorImpact": false,
-                  "rmin_re": null,
-                  "kp_18": null,
-                  "kp_90": null,
-                  "kp_135": null,
-                  "kp_180": null,
-                  "estimatedDuration": null,
-                  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49581/-1",
-                  "impactList": [],
-                  "cmeIDs": [
-                    "2026-11-15T18:38:00-CME-001"
-                  ]
-                },
-                {
-                  "modelCompletionTime": "2026-11-15T21:11Z",
-                  "au": 5.5,
-                  "estimatedShockArrivalTime": null,
-                  "isEarthGB": false,
-                  "isEarthMinorImpact": false,
-                  "rmin_re": null,
-                  "kp_18": null,
-                  "kp_90": null,
-                  "kp_135": null,
-                  "kp_180": null,
-                  "estimatedDuration": null,
-                  "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49582/-1",
-                  "impactList": [
-                    {
-                      "location": "Lucy",
-                      "arrivalTime": "2026-12-02T12:00Z",
-                      "isGlancingBlow": true,
-                      "isMinorImpact": false
-                    }
-                  ],
-                  "cmeIDs": [
-                    "2026-11-15T18:38:00-CME-001"
-                  ]
-                }
-              ]
-            }
-          ],
-          "linkedEvents": null,
-          "sentNotifications": [
-            {
-              "messageID": "20261115-AL-003",
-              "messageIssueTime": "2026-11-15T22:33Z",
-              "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49583/1"
-            }
-          ],
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49579/-1",
-          "submissionTime": "2026-11-16T12:23Z",
-          "versionId": 2
-        },
         {
           "activityID": "2026-11-16T12:00:00-CME-001",
           "catalog": "M2M_CATALOG",
@@ -6898,20 +6593,71 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49871/-1",
           "submissionTime": "2026-11-29T21:52Z",
           "versionId": 1
+        },
+        {
+          "activityID": "2026-11-29T21:36:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-11-29T21:36Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "Narrow CME first seen to the NW by SOHO LASCO C2 beginning at 2026-11-29T21:36Z, as well as by GOES CCOR-1 in later frames. This CME is not seen in STEREO A COR2 due to a data gap beginning at 2026-11-29T17:53Z and is blocked by the pylon in SOHO LASCO C3. The source of this event is likely far sided and can be seen as field line opening in SDO AIA 171 beginning at approx. 2026-11-29T21:03Z.",
+          "morphologyKeywords": [],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-11-30T07:43Z",
+              "latitude": 48.0,
+              "longitude": null,
+              "halfAngle": 14.0,
+              "speed": 355.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "Plane-of-sky using a longitude of W90 due to far sided source location and lack of STEREO A COR2 to triangulate.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 7.8,
+              "tilt": null,
+              "submissionTime": "2026-11-30T01:18Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49874/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49873/-1",
+          "submissionTime": "2026-11-30T01:15Z",
+          "versionId": 1
         }
       ],
       "error": null
     },
     "sep": {
       "ok": true,
-      "url": "https://api.nasa.gov/DONKI/SEP?startDate=2026-11-15&endDate=2026-11-29&api_key=NASA_API_KEY",
+      "url": "https://api.nasa.gov/DONKI/SEP?startDate=2026-11-16&endDate=2026-11-30&api_key=NASA_API_KEY",
       "count": 0,
       "data": [],
       "error": null
     },
     "flr": {
       "ok": false,
-      "url": "https://api.nasa.gov/DONKI/FLR?startDate=2026-11-15&endDate=2026-11-29&api_key=NASA_API_KEY",
+      "url": "https://api.nasa.gov/DONKI/FLR?startDate=2026-11-16&endDate=2026-11-30&api_key=NASA_API_KEY",
       "count": 0,
       "data": [],
       "error": "HTTP Error 404: Not Found"
