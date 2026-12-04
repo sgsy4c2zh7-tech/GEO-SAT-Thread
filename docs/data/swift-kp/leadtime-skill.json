@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-11-29T07:41:17Z",
+  "updated_at": "2026-12-04T04:32:18Z",
   "model": "SWIFT-Kp-AI-v0.9-adaptive-residual-CH",
   "overall": {
-    "count": 572,
-    "mae": 0.966,
-    "bias": -0.308,
-    "rmse": 1.251,
-    "hit_rate_within_1kp": 68.4,
-    "hit_rate_within_067kp": 52.1,
-    "g_scale_hit_rate": 98.8
+    "count": 639,
+    "mae": 0.937,
+    "bias": -0.134,
+    "rmse": 1.206,
+    "hit_rate_within_1kp": 68.9,
+    "hit_rate_within_067kp": 53.2,
+    "g_scale_hit_rate": 99.2
   },
   "by_lead_day": [
     {
       "lead_day": 1,
-      "count": 205,
-      "mae": 0.816,
-      "bias": -0.329,
-      "rmse": 1.098,
-      "hit_rate_within_1kp": 76.6,
-      "hit_rate_within_067kp": 61.0,
+      "count": 208,
+      "mae": 0.849,
+      "bias": -0.148,
+      "rmse": 1.141,
+      "hit_rate_within_1kp": 74.0,
+      "hit_rate_within_067kp": 60.1,
       "g_scale_hit_rate": 100.0
     },
     {
       "lead_day": 2,
-      "count": 187,
-      "mae": 1.024,
-      "bias": -0.285,
-      "rmse": 1.31,
+      "count": 215,
+      "mae": 0.985,
+      "bias": -0.116,
+      "rmse": 1.244,
       "hit_rate_within_1kp": 67.4,
-      "hit_rate_within_067kp": 50.3,
-      "g_scale_hit_rate": 97.9
+      "hit_rate_within_067kp": 50.2,
+      "g_scale_hit_rate": 98.6
     },
     {
       "lead_day": 3,
-      "count": 180,
-      "mae": 1.077,
-      "bias": -0.307,
-      "rmse": 1.347,
-      "hit_rate_within_1kp": 60.0,
-      "hit_rate_within_067kp": 43.9,
-      "g_scale_hit_rate": 98.3
+      "count": 216,
+      "mae": 0.974,
+      "bias": -0.139,
+      "rmse": 1.23,
+      "hit_rate_within_1kp": 65.3,
+      "hit_rate_within_067kp": 49.5,
+      "g_scale_hit_rate": 99.1
     }
   ],
   "adaptive_bias": {
@@ -50,26 +50,26 @@
     "leads": {
       "24": {
         "nominal_lead_hours": 24,
-        "count": 70,
-        "bias": -0.191,
+        "count": 76,
+        "bias": -0.008,
         "alpha": 0.3,
-        "subtract_from_kp": -0.057,
+        "subtract_from_kp": -0.003,
         "status": "active"
       },
       "48": {
         "nominal_lead_hours": 48,
-        "count": 67,
-        "bias": -0.046,
+        "count": 78,
+        "bias": 0.002,
         "alpha": 0.3,
-        "subtract_from_kp": -0.014,
+        "subtract_from_kp": 0.0,
         "status": "active"
       },
       "72": {
         "nominal_lead_hours": 72,
-        "count": 27,
-        "bias": -0.359,
-        "alpha": 0.15,
-        "subtract_from_kp": -0.054,
+        "count": 32,
+        "bias": -0.312,
+        "alpha": 0.3,
+        "subtract_from_kp": -0.094,
         "status": "active"
       }
     }
