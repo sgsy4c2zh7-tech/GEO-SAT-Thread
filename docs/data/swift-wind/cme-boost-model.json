@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-04T04:31:14Z",
+  "updated_at": "2026-12-04T22:35:15Z",
   "model": "SWIFT CME Wind Boost Learner",
   "definition": "observed_delta_v = max(0, post_arrival_peak_speed - pre_arrival_median_speed)",
   "windows": {
     "pre_baseline": "arrival-12h to arrival-3h median",
     "post_peak": "arrival to arrival+18h max"
   },
-  "sample_count": 80,
+  "sample_count": 81,
   "global": {
-    "intercept": 107.6813,
-    "speed_geometry_slope": 0.094324,
+    "intercept": 111.0302,
+    "speed_geometry_slope": 0.073753,
     "formula": "delta_v = class_median*0.55 + max(0, intercept + slope*(speed-500)*geometry)*0.45"
   },
   "by_impact_class": {
     "ENLIL-HIT": {
-      "count": 5,
-      "median_delta_v": 176.34,
-      "mean_delta_v": 163.65,
+      "count": 6,
+      "median_delta_v": 197.68,
+      "mean_delta_v": 178.36,
       "default_used": false
     },
     "CORE-HIT": {
@@ -51,50 +51,6 @@
     }
   },
   "samples": [
-    {
-      "id": "2026-11-05T20:00:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "MISS",
-      "earth_candidate": false,
-      "confidence": 0.02,
-      "geometry_multiplier": 0.0,
-      "t0": "2026-11-05T20:00:00Z",
-      "arrival_time": "2026-11-07T18:52:02Z",
-      "transit_hours": 46.87,
-      "speed": 798.0,
-      "effective_speed": 199.5,
-      "half_angle": 13.0,
-      "longitude": -35.0,
-      "latitude": 2.0,
-      "angular_separation": 35.05,
-      "baseline_speed": 555.58,
-      "post_peak_speed": 808.43,
-      "observed_delta_v": 252.85,
-      "pre_count": 201,
-      "post_count": 1625
-    },
-    {
-      "id": "2026-11-06T16:15:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "MISS",
-      "earth_candidate": false,
-      "confidence": 0.02,
-      "geometry_multiplier": 0.0,
-      "t0": "2026-11-06T16:15:00Z",
-      "arrival_time": "2026-11-08T09:42:48Z",
-      "transit_hours": 41.46,
-      "speed": 902.0,
-      "effective_speed": 225.5,
-      "half_angle": 45.0,
-      "longitude": -173.0,
-      "latitude": 14.0,
-      "angular_separation": 164.38,
-      "baseline_speed": 709.5,
-      "post_peak_speed": 831.53,
-      "observed_delta_v": 122.03,
-      "pre_count": 568,
-      "post_count": 1197
-    },
     {
       "id": "2026-11-08T08:48:00-CME-001",
       "source": "DONKI",
@@ -1674,8 +1630,8 @@
       "latitude": 35.0,
       "angular_separation": 97.36,
       "baseline_speed": 419.39,
-      "post_peak_speed": 544.05,
-      "observed_delta_v": 124.66,
+      "post_peak_speed": 537.27,
+      "observed_delta_v": 117.88,
       "pre_count": 159,
       "post_count": 1084
     },
@@ -1696,10 +1652,10 @@
       "latitude": 7.0,
       "angular_separation": 41.49,
       "baseline_speed": 417.74,
-      "post_peak_speed": 594.08,
-      "observed_delta_v": 176.34,
+      "post_peak_speed": 626.94,
+      "observed_delta_v": 209.2,
       "pre_count": 273,
-      "post_count": 990
+      "post_count": 1136
     },
     {
       "id": "2026-11-30T10:08:00-CME-001",
@@ -1718,10 +1674,10 @@
       "latitude": 11.0,
       "angular_separation": 36.48,
       "baseline_speed": 417.74,
-      "post_peak_speed": 594.08,
-      "observed_delta_v": 176.34,
+      "post_peak_speed": 626.94,
+      "observed_delta_v": 209.2,
       "pre_count": 273,
-      "post_count": 990
+      "post_count": 1136
     },
     {
       "id": "2026-11-27T15:24:00-CME-001",
@@ -1740,10 +1696,10 @@
       "latitude": -7.0,
       "angular_separation": 121.73,
       "baseline_speed": 406.08,
-      "post_peak_speed": 594.08,
-      "observed_delta_v": 188.0,
+      "post_peak_speed": 647.82,
+      "observed_delta_v": 241.74,
       "pre_count": 541,
-      "post_count": 448
+      "post_count": 1584
     },
     {
       "id": "2026-11-30T05:36:00-CME-001",
@@ -1762,10 +1718,10 @@
       "latitude": 7.0,
       "angular_separation": 41.49,
       "baseline_speed": 412.59,
-      "post_peak_speed": 594.08,
-      "observed_delta_v": 181.49,
+      "post_peak_speed": 647.82,
+      "observed_delta_v": 235.23,
       "pre_count": 541,
-      "post_count": 324
+      "post_count": 1709
     },
     {
       "id": "2026-11-30T10:08:00-CME-001",
@@ -1784,10 +1740,10 @@
       "latitude": 11.0,
       "angular_separation": 36.48,
       "baseline_speed": 417.74,
-      "post_peak_speed": 594.08,
-      "observed_delta_v": 176.34,
+      "post_peak_speed": 647.82,
+      "observed_delta_v": 230.08,
       "pre_count": 541,
-      "post_count": 250
+      "post_count": 1783
     },
     {
       "id": "2026-11-30T14:48:00-CME-001",
@@ -1806,10 +1762,76 @@
       "latitude": 29.0,
       "angular_separation": 33.71,
       "baseline_speed": 418.1,
-      "post_peak_speed": 594.08,
-      "observed_delta_v": 175.98,
+      "post_peak_speed": 647.82,
+      "observed_delta_v": 229.72,
       "pre_count": 541,
-      "post_count": 230
+      "post_count": 1803
+    },
+    {
+      "id": "2026-11-29T21:36:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "MISS",
+      "earth_candidate": false,
+      "confidence": 0.02,
+      "geometry_multiplier": 0.0,
+      "t0": "2026-11-29T21:36:00Z",
+      "arrival_time": "2026-12-04T06:57:08Z",
+      "transit_hours": 105.35,
+      "speed": 355.0,
+      "effective_speed": 88.8,
+      "half_angle": 14.0,
+      "longitude": 0.0,
+      "latitude": 48.0,
+      "angular_separation": 48.0,
+      "baseline_speed": 413.47,
+      "post_peak_speed": 647.82,
+      "observed_delta_v": 234.35,
+      "pre_count": 542,
+      "post_count": 1771
+    },
+    {
+      "id": "2026-12-01T08:00:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "ENLIL-HIT",
+      "earth_candidate": true,
+      "confidence": 1.0,
+      "geometry_multiplier": 1.0,
+      "t0": "2026-12-01T08:00:00Z",
+      "arrival_time": "2026-12-04T10:00:00Z",
+      "transit_hours": 74.0,
+      "speed": 471.0,
+      "effective_speed": 471.0,
+      "half_angle": 16.0,
+      "longitude": -32.0,
+      "latitude": 0.0,
+      "angular_separation": 32.0,
+      "baseline_speed": 461.66,
+      "post_peak_speed": 647.82,
+      "observed_delta_v": 186.16,
+      "pre_count": 655,
+      "post_count": 1448
+    },
+    {
+      "id": "2026-12-01T08:00:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "MISS",
+      "earth_candidate": false,
+      "confidence": 0.02,
+      "geometry_multiplier": 0.0,
+      "t0": "2026-12-01T08:00:00Z",
+      "arrival_time": "2026-12-04T15:24:20Z",
+      "transit_hours": 79.41,
+      "speed": 471.0,
+      "effective_speed": 117.8,
+      "half_angle": 16.0,
+      "longitude": -32.0,
+      "latitude": 0.0,
+      "angular_separation": 32.0,
+      "baseline_speed": 563.7,
+      "post_peak_speed": 597.12,
+      "observed_delta_v": 33.42,
+      "pre_count": 937,
+      "post_count": 846
     }
   ]
 }
