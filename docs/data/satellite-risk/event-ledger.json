@@ -1,7 +1,143 @@
 {
   "schema_version": "SWIFT-GEO-SAT-EVENT-LEDGER-v0.4",
-  "updated_at": "2026-12-05T11:11:53.218341Z",
+  "updated_at": "2026-12-05T19:31:14.037518Z",
   "events": [
+    {
+      "issued_at": "2026-12-05T16:41:00Z",
+      "title": "Product Anomaly/Outage: Update #1 GOES-18 GRB outage-Issued: December 05, 2026 1641Z",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-02T16:41:00Z",
+          "window_end": "2026-12-05T16:41:00Z",
+          "max_wind_kms": 647.82,
+          "max_kp": 3.33,
+          "min_bz_nt": -8.88,
+          "n_wind": 4963,
+          "n_kp": 24,
+          "n_bz": 7034
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 57.4,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": 1.0,
+          "bz_nt": -2.15,
+          "wind_kms": 465.71
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": 551.59,
+            "max_kp": 1.67,
+            "min_bz_nt": -5.57,
+            "n_wind": 442,
+            "n_kp": 2,
+            "n_bz": 721
+          },
+          "24": {
+            "max_wind_kms": 636.04,
+            "max_kp": 3.33,
+            "min_bz_nt": -7.65,
+            "n_wind": 2183,
+            "n_kp": 8,
+            "n_bz": 2839
+          },
+          "72": {
+            "max_wind_kms": 647.82,
+            "max_kp": 3.33,
+            "min_bz_nt": -8.88,
+            "n_wind": 4963,
+            "n_kp": 24,
+            "n_bz": 7034
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
+    {
+      "issued_at": "2026-12-05T13:54:00Z",
+      "title": "Product Anomaly/Outage: GOES-18 GRB outage-Issued: December 05, 2026 1354Z",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-02T13:54:00Z",
+          "window_end": "2026-12-05T13:54:00Z",
+          "max_wind_kms": 647.82,
+          "max_kp": 3.33,
+          "min_bz_nt": -8.88,
+          "n_wind": 4765,
+          "n_kp": 24,
+          "n_bz": 6700
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 57.4,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": 1.0,
+          "bz_nt": 1.82,
+          "wind_kms": 399.55
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": 551.59,
+            "max_kp": 1.67,
+            "min_bz_nt": -3.36,
+            "n_wind": 466,
+            "n_kp": 2,
+            "n_bz": 721
+          },
+          "24": {
+            "max_wind_kms": 636.04,
+            "max_kp": 3.33,
+            "min_bz_nt": -7.65,
+            "n_wind": 2296,
+            "n_kp": 8,
+            "n_bz": 2817
+          },
+          "72": {
+            "max_wind_kms": 647.82,
+            "max_kp": 3.33,
+            "min_bz_nt": -8.88,
+            "n_wind": 4765,
+            "n_kp": 24,
+            "n_bz": 6700
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
     {
       "issued_at": "2026-12-04T19:14:00Z",
       "title": "Product Outage/Anomaly: GOES-East Intermediate Cloud Top Height Full Disk Product Outage - Issued December 04, 2026 1914Z",
@@ -41,9 +177,9 @@
         },
         "windows": {
           "6": {
-            "max_wind_kms": 581.86,
+            "max_wind_kms": 579.31,
             "max_kp": 3.33,
-            "min_bz_nt": -6.84,
+            "min_bz_nt": -6.71,
             "n_wind": 670,
             "n_kp": 2,
             "n_bz": 673
@@ -10860,6 +10996,27 @@
       "issued_at": null,
       "title": "Product Outage/Anomaly: GOES-East Intermediate Cloud Top Height Full",
       "satellites": [],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      },
+      "space_weather_windows": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      }
+    },
+    {
+      "issued_at": null,
+      "title": "Product Anomaly/Outage: Update #1 GOES-18 GRB outage-Issued: December",
+      "satellites": [
+        "GOES-18"
+      ],
       "scope": "product/data",
       "nature": "anomaly/outage",
       "issue_category": "PRODUCT_DATA",
