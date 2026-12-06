@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T07:46:51Z",
-  "model": "SWIFT-RB-ELECTRON-v0.2-b5c9b1f76a|SWIFT-CHARGE-v0.2-3d7afd2ab7",
+  "updated_at": "2026-12-06T18:00:21Z",
+  "model": "SWIFT-RB-ELECTRON-v0.2-daa8629332|SWIFT-CHARGE-v0.2-3d7afd2ab7",
   "observation_rule": "Only docs/data/swift-charging/observed.json rows are verification truth; model outputs are never self-scored.",
   "nominal_lead_skill": {
     "surface": [
@@ -54,23 +54,23 @@
     "nominal_lead_skill": [
       {
         "nominal_lead_hours": 24,
-        "count": 81,
+        "count": 83,
         "status": "verified",
-        "mae_dex": 0.8756,
-        "bias_dex": -0.3619,
-        "rmse_dex": 1.1239,
-        "hit_rate_factor2": 18.5,
-        "hit_rate_factor3": 39.5
+        "mae_dex": 0.8606,
+        "bias_dex": -0.347,
+        "rmse_dex": 1.1111,
+        "hit_rate_factor2": 19.3,
+        "hit_rate_factor3": 41.0
       },
       {
         "nominal_lead_hours": 48,
-        "count": 81,
+        "count": 80,
         "status": "verified",
-        "mae_dex": 0.7656,
-        "bias_dex": -0.2383,
-        "rmse_dex": 0.998,
-        "hit_rate_factor2": 27.2,
-        "hit_rate_factor3": 43.2
+        "mae_dex": 0.7636,
+        "bias_dex": -0.2297,
+        "rmse_dex": 0.9989,
+        "hit_rate_factor2": 27.5,
+        "hit_rate_factor3": 43.8
       },
       {
         "nominal_lead_hours": 72,
@@ -813,18 +813,27 @@
           "observed": 513.4276123046875,
           "error_dex": 0.77821,
           "ratio": 6.00086
+        },
+        {
+          "issued_at": "2026-12-05T18:10:08Z",
+          "target_time": "2026-12-06T15:10:08Z",
+          "lead_hours": 21,
+          "predicted": 3632.2836,
+          "observed": 1616.840576171875,
+          "error_dex": 0.35151,
+          "ratio": 2.24653
+        },
+        {
+          "issued_at": "2026-12-05T18:10:08Z",
+          "target_time": "2026-12-06T18:10:08Z",
+          "lead_hours": 24,
+          "predicted": 3317.8352,
+          "observed": 2295.90966796875,
+          "error_dex": 0.1599,
+          "ratio": 1.44511
         }
       ],
       "48h": [
-        {
-          "issued_at": "2026-11-04T19:56:26Z",
-          "target_time": "2026-11-06T16:56:26Z",
-          "lead_hours": 45,
-          "predicted": 498.2241,
-          "observed": 4206.138671875,
-          "error_dex": -0.92646,
-          "ratio": 0.11845
-        },
         {
           "issued_at": "2026-11-04T19:56:26Z",
           "target_time": "2026-11-06T19:56:26Z",

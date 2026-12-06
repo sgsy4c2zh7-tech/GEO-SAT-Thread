@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:48:45Z",
+  "updated_at": "2026-12-06T18:03:04Z",
   "retention_days": 730,
   "history": [
     {
@@ -12951,6 +12951,91 @@
         "hit_rate_3nt": 56.3,
         "brier_score": 0.1382,
         "direction_hit_rate_threshold60": 67.3
+      },
+      "kp_model": "SWIFT-Kp-AI-v0.9-adaptive-residual-CH",
+      "bz_model": "SWIFT-Bz-v2.1-lead-calibration",
+      "cme_all": {
+        "count": 87,
+        "mae_hours": 6.36,
+        "median_ae_hours": 5.62,
+        "bias_hours": -0.71,
+        "within_6h": 51.7,
+        "within_12h": 100.0
+      },
+      "dbm_gamma": {
+        "gamma_km_inv": 3e-08,
+        "count": 0,
+        "status": "learning",
+        "method": "default DBM gamma until >=5 shock-proxy events"
+      }
+    },
+    {
+      "time": "2026-12-06T18:03:04Z",
+      "swift_wind_30d": {
+        "count": 1885,
+        "mae": 72.99,
+        "median_ae": 55.62,
+        "rmse": 96.51,
+        "bias": 5.82,
+        "p90_ae": 165.86,
+        "hit_rate_50": 46.0,
+        "hit_rate_75": 62.4,
+        "hit_rate_100": 74.0,
+        "pearson_r": 0.283
+      },
+      "enlil_wind_30d": {
+        "count": 39801,
+        "mae": 68.95,
+        "median_ae": 44.77,
+        "rmse": 98.47,
+        "bias": 23.46,
+        "p90_ae": 205.44,
+        "hit_rate_50": 54.4,
+        "hit_rate_75": 69.9,
+        "hit_rate_100": 79.5,
+        "pearson_r": 0.633
+      },
+      "kp_current_30d": {
+        "count": 642,
+        "mae": 0.947,
+        "median_ae": 0.67,
+        "rmse": 1.217,
+        "bias": -0.131,
+        "p90_ae": 2.0,
+        "hit_rate_067": 52.6,
+        "hit_rate_1": 67.9,
+        "pearson_r": 0.183
+      },
+      "bz_current_30d": {
+        "count": 655,
+        "bz_min_mae": 3.33,
+        "bz_min_bias": -1.641,
+        "bz_min_rmse": 4.319,
+        "hit_rate_2nt": 41.2,
+        "hit_rate_3nt": 56.0,
+        "brier_score": 0.1396,
+        "direction_hit_rate_threshold60": 66.6
+      },
+      "kp_all_30d": {
+        "count": 642,
+        "mae": 0.947,
+        "median_ae": 0.67,
+        "rmse": 1.217,
+        "bias": -0.131,
+        "p90_ae": 2.0,
+        "hit_rate_067": 52.6,
+        "hit_rate_1": 67.9,
+        "pearson_r": 0.183
+      },
+      "bz_all_30d": {
+        "count": 655,
+        "bz_min_mae": 3.33,
+        "bz_min_bias": -1.641,
+        "bz_min_rmse": 4.319,
+        "hit_rate_2nt": 41.2,
+        "hit_rate_3nt": 56.0,
+        "brier_score": 0.1396,
+        "direction_hit_rate_threshold60": 66.6
       },
       "kp_model": "SWIFT-Kp-AI-v0.9-adaptive-residual-CH",
       "bz_model": "SWIFT-Bz-v2.1-lead-calibration",
