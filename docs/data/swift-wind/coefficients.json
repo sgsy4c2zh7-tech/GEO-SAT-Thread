@@ -1,6 +1,6 @@
 {
   "version": "SWIFT-Wind-AI-v0.7-adaptive-weights",
-  "updated_at": "2026-12-08T04:28:57Z",
+  "updated_at": "2026-12-08T18:43:33Z",
   "weights": {
     "recent": 0.5090909090909091,
     "rotation27": 0.35454545454545455,
@@ -22,47 +22,47 @@
     "fit_window_days": 45,
     "bins": {
       "near": {
-        "status": "adaptive",
-        "sample_count": 235,
-        "train_count": 188,
-        "validation_count": 47,
-        "reliability": 0.974,
-        "train_prior_mae_kms": 44.34,
-        "train_applied_mae_kms": 37.08,
-        "validation_prior_mae_kms": 85.83,
-        "validation_applied_mae_kms": 79.69,
-        "validation_improvement_kms": 6.14,
+        "status": "rejected-no-out-of-sample-improvement",
+        "sample_count": 232,
+        "train_count": 186,
+        "validation_count": 46,
+        "reliability": 0.9583,
+        "train_prior_mae_kms": 49.09,
+        "train_applied_mae_kms": 36.57,
+        "validation_prior_mae_kms": 69.09,
+        "validation_applied_mae_kms": 69.09,
+        "validation_improvement_kms": 0.0,
         "fitted_weights": {
-          "recent": 0.91818,
+          "recent": 0.91148,
           "rotation27": 0.0,
           "hss_nonlinear": 0.0,
-          "wsa": 0.08182
+          "wsa": 0.08852
         },
         "applied_weights": {
-          "recent": 0.90752,
-          "rotation27": 0.00923,
-          "hss_nonlinear": 0.00118,
-          "wsa": 0.08206
+          "recent": 0.50909,
+          "rotation27": 0.35455,
+          "hss_nonlinear": 0.04545,
+          "wsa": 0.09091
         },
         "fit_window_days": 45,
         "max_cme_for_fit_kms": 25.0
       },
       "mid": {
         "status": "rejected-no-out-of-sample-improvement",
-        "sample_count": 480,
-        "train_count": 384,
-        "validation_count": 96,
+        "sample_count": 493,
+        "train_count": 394,
+        "validation_count": 99,
         "reliability": 1.0,
-        "train_prior_mae_kms": 69.22,
-        "train_applied_mae_kms": 65.4,
-        "validation_prior_mae_kms": 74.93,
-        "validation_applied_mae_kms": 74.93,
+        "train_prior_mae_kms": 72.96,
+        "train_applied_mae_kms": 71.09,
+        "validation_prior_mae_kms": 60.94,
+        "validation_applied_mae_kms": 60.94,
         "validation_improvement_kms": 0.0,
         "fitted_weights": {
-          "recent": 0.01219,
-          "rotation27": 0.64421,
+          "recent": 0.0,
+          "rotation27": 0.46771,
           "hss_nonlinear": 0.0,
-          "wsa": 0.3436
+          "wsa": 0.53229
         },
         "applied_weights": {
           "recent": 0.50909,
@@ -75,26 +75,26 @@
       },
       "far": {
         "status": "adaptive",
-        "sample_count": 615,
-        "train_count": 492,
+        "sample_count": 613,
+        "train_count": 490,
         "validation_count": 123,
         "reliability": 1.0,
-        "train_prior_mae_kms": 68.0,
-        "train_applied_mae_kms": 48.62,
-        "validation_prior_mae_kms": 52.73,
-        "validation_applied_mae_kms": 46.76,
-        "validation_improvement_kms": 5.97,
+        "train_prior_mae_kms": 73.22,
+        "train_applied_mae_kms": 52.28,
+        "validation_prior_mae_kms": 41.8,
+        "validation_applied_mae_kms": 39.42,
+        "validation_improvement_kms": 2.38,
         "fitted_weights": {
           "recent": 0.0,
-          "rotation27": 0.59238,
+          "rotation27": 0.61104,
           "hss_nonlinear": 0.0,
-          "wsa": 0.40762
+          "wsa": 0.38896
         },
         "applied_weights": {
           "recent": 0.0,
-          "rotation27": 0.59238,
+          "rotation27": 0.61104,
           "hss_nonlinear": 0.0,
-          "wsa": 0.40762
+          "wsa": 0.38896
         },
         "fit_window_days": 45,
         "max_cme_for_fit_kms": 25.0
@@ -102,8 +102,8 @@
     }
   },
   "calibration": {
-    "gain": 0.78002,
-    "offset": 25.664
+    "gain": 0.78001,
+    "offset": 24.513
   },
   "limits": {
     "min_speed": 260.0,
@@ -121,15 +121,15 @@
   "rotation_shift_hours": 0,
   "training_points": 2239,
   "last_fit": {
-    "time": "2026-12-08T04:28:57Z",
-    "fit_count": 224,
+    "time": "2026-12-08T18:43:33Z",
+    "fit_count": 222,
     "gain_candidate": 0.78,
-    "offset_candidate": 45.276,
-    "gain_applied": 0.78002,
-    "offset_applied": 25.664,
-    "mae": 70.96,
-    "bias": -19.6
+    "offset_candidate": 22.374,
+    "gain_applied": 0.78001,
+    "offset_applied": 24.513,
+    "mae": 82.39,
+    "bias": 2.15
   },
-  "rotation27_shift_hours": -33,
-  "cme_boost_sample_count": 81
+  "rotation27_shift_hours": 27,
+  "cme_boost_sample_count": 85
 }
