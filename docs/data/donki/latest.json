@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T03:31:57.763519+00:00",
-  "stamp": "2026-12-09T0300Z",
+  "generated_at": "2026-12-09T20:18:40.618068+00:00",
+  "stamp": "2026-12-09T2000Z",
   "source": "NASA DONKI",
   "startDate": "2026-11-25",
   "endDate": "2026-12-09",
@@ -9,7 +9,7 @@
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 102,
+  "total_count": 103,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
@@ -1054,7 +1054,7 @@
     "cme": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-11-25&endDate=2026-12-09&api_key=NASA_API_KEY",
-      "count": 59,
+      "count": 60,
       "data": [
         {
           "activityID": "2026-11-25T00:00:00-CME-001",
@@ -6356,6 +6356,58 @@
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49947/-1",
           "submissionTime": "2026-12-06T20:13Z",
+          "versionId": 1
+        },
+        {
+          "activityID": "2026-12-09T01:48:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-09T01:48Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "This CME is faint but visible to the northeast in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. The source is a far-sided filament eruption which lifts off beyond the northeast limb starting around 2026-12-09T01:00Z as seen in SDO AIA 171/304 and GOES SUVI 171/284/304. Faint field line movement is observed in SDO AIA 193 and GOES SUVI 195 imagery at this time as well.",
+          "morphologyKeywords": [],
+          "sourceSignatureKeywords": [
+            "Filament eruption",
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-09T08:13Z",
+              "latitude": 41.0,
+              "longitude": null,
+              "halfAngle": 19.0,
+              "speed": 563.0,
+              "type": "C",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "A plane-of-sky measurement was made using a longitude of -90 degrees due to the far-sided and therefore unknown source location.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 9.3,
+              "tilt": null,
+              "submissionTime": "2026-12-09T12:23Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49960/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49959/-1",
+          "submissionTime": "2026-12-09T12:22Z",
           "versionId": 1
         }
       ],
