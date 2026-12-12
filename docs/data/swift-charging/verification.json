@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T05:59:43Z",
-  "model": "SWIFT-RB-ELECTRON-v0.2-5df9c4c55c|SWIFT-CHARGE-v0.2-3d7afd2ab7",
+  "updated_at": "2026-12-12T14:56:05Z",
+  "model": "SWIFT-RB-ELECTRON-v0.2-88bd7b83e1|SWIFT-CHARGE-v0.2-3d7afd2ab7",
   "observation_rule": "Only docs/data/swift-charging/observed.json rows are verification truth; model outputs are never self-scored.",
   "nominal_lead_skill": {
     "surface": [
@@ -54,33 +54,33 @@
     "nominal_lead_skill": [
       {
         "nominal_lead_hours": 24,
-        "count": 88,
+        "count": 93,
         "status": "verified",
-        "mae_dex": 0.7189,
-        "bias_dex": -0.2209,
-        "rmse_dex": 0.9565,
-        "hit_rate_factor2": 27.3,
-        "hit_rate_factor3": 50.0
+        "mae_dex": 0.7043,
+        "bias_dex": -0.2128,
+        "rmse_dex": 0.9387,
+        "hit_rate_factor2": 28.0,
+        "hit_rate_factor3": 50.5
       },
       {
         "nominal_lead_hours": 48,
-        "count": 87,
+        "count": 90,
         "status": "verified",
-        "mae_dex": 0.6271,
-        "bias_dex": 0.0069,
-        "rmse_dex": 0.7702,
-        "hit_rate_factor2": 31.0,
-        "hit_rate_factor3": 48.3
+        "mae_dex": 0.6439,
+        "bias_dex": 0.0444,
+        "rmse_dex": 0.7896,
+        "hit_rate_factor2": 30.0,
+        "hit_rate_factor3": 46.7
       },
       {
         "nominal_lead_hours": 72,
-        "count": 60,
+        "count": 58,
         "status": "verified",
-        "mae_dex": 1.0927,
-        "bias_dex": -0.3807,
-        "rmse_dex": 1.3651,
-        "hit_rate_factor2": 15.0,
-        "hit_rate_factor3": 23.3
+        "mae_dex": 0.9735,
+        "bias_dex": -0.1521,
+        "rmse_dex": 1.1838,
+        "hit_rate_factor2": 15.5,
+        "hit_rate_factor3": 24.1
       }
     ],
     "lead_pairs": {
@@ -873,9 +873,54 @@
           "target_time": "2026-12-11T06:50:44Z",
           "lead_hours": 21,
           "predicted": 131.2517,
-          "observed": 485.29779052734375,
-          "error_dex": -0.5679,
-          "ratio": 0.27046
+          "observed": 337.1707458496094,
+          "error_dex": -0.40974,
+          "ratio": 0.38927
+        },
+        {
+          "issued_at": "2026-12-10T09:50:44Z",
+          "target_time": "2026-12-11T09:50:44Z",
+          "lead_hours": 24,
+          "predicted": 138.5324,
+          "observed": 935.8409423828125,
+          "error_dex": -0.82965,
+          "ratio": 0.14803
+        },
+        {
+          "issued_at": "2026-12-10T09:50:44Z",
+          "target_time": "2026-12-11T12:50:44Z",
+          "lead_hours": 27,
+          "predicted": 471.8998,
+          "observed": 1981.7843017578125,
+          "error_dex": -0.62321,
+          "ratio": 0.23812
+        },
+        {
+          "issued_at": "2026-12-11T05:59:43Z",
+          "target_time": "2026-12-12T02:59:43Z",
+          "lead_hours": 21,
+          "predicted": 558.3253,
+          "observed": 118.10255432128906,
+          "error_dex": 0.67463,
+          "ratio": 4.72746
+        },
+        {
+          "issued_at": "2026-12-11T05:59:43Z",
+          "target_time": "2026-12-12T05:59:43Z",
+          "lead_hours": 24,
+          "predicted": 461.951,
+          "observed": 435.7729797363281,
+          "error_dex": 0.02534,
+          "ratio": 1.06007
+        },
+        {
+          "issued_at": "2026-12-11T05:59:43Z",
+          "target_time": "2026-12-12T08:59:43Z",
+          "lead_hours": 27,
+          "predicted": 754.0879,
+          "observed": 431.2740783691406,
+          "error_dex": 0.24267,
+          "ratio": 1.74851
         }
       ],
       "48h": [
@@ -1661,45 +1706,36 @@
           "observed": 1284.72509765625,
           "error_dex": 0.78775,
           "ratio": 6.13402
+        },
+        {
+          "issued_at": "2026-12-10T09:50:44Z",
+          "target_time": "2026-12-12T06:50:44Z",
+          "lead_hours": 45,
+          "predicted": 2321.9135,
+          "observed": 505.66461181640625,
+          "error_dex": 0.66198,
+          "ratio": 4.59181
+        },
+        {
+          "issued_at": "2026-12-10T09:50:44Z",
+          "target_time": "2026-12-12T09:50:44Z",
+          "lead_hours": 48,
+          "predicted": 3685.7297,
+          "observed": 411.58038330078125,
+          "error_dex": 0.95207,
+          "ratio": 8.95507
+        },
+        {
+          "issued_at": "2026-12-10T09:50:44Z",
+          "target_time": "2026-12-12T12:50:44Z",
+          "lead_hours": 51,
+          "predicted": 30596.3701,
+          "observed": 511.80487060546875,
+          "error_dex": 1.77657,
+          "ratio": 59.78132
         }
       ],
       "72h": [
-        {
-          "issued_at": "2026-11-08T13:40:31Z",
-          "target_time": "2026-11-11T10:40:31Z",
-          "lead_hours": 69,
-          "predicted": 12.2732,
-          "observed": 2447.58203125,
-          "error_dex": -2.29978,
-          "ratio": 0.00501
-        },
-        {
-          "issued_at": "2026-11-08T13:40:31Z",
-          "target_time": "2026-11-11T13:40:31Z",
-          "lead_hours": 72,
-          "predicted": 5.3076,
-          "observed": 5776.849609375,
-          "error_dex": -3.03679,
-          "ratio": 0.00092
-        },
-        {
-          "issued_at": "2026-11-08T19:47:11Z",
-          "target_time": "2026-11-11T16:47:11Z",
-          "lead_hours": 69,
-          "predicted": 5.4184,
-          "observed": 6490.142578125,
-          "error_dex": -3.07838,
-          "ratio": 0.00083
-        },
-        {
-          "issued_at": "2026-11-08T19:47:11Z",
-          "target_time": "2026-11-11T19:47:11Z",
-          "lead_hours": 72,
-          "predicted": 2.4778,
-          "observed": 3470.567138671875,
-          "error_dex": -3.14633,
-          "ratio": 0.00071
-        },
         {
           "issued_at": "2026-11-13T11:12:38Z",
           "target_time": "2026-11-16T08:12:38Z",
@@ -2203,6 +2239,24 @@
           "observed": 406.609619140625,
           "error_dex": 0.8925,
           "ratio": 7.80729
+        },
+        {
+          "issued_at": "2026-12-08T18:44:48Z",
+          "target_time": "2026-12-11T15:44:48Z",
+          "lead_hours": 69,
+          "predicted": 16190.533,
+          "observed": 2417.844482421875,
+          "error_dex": 0.82583,
+          "ratio": 6.69627
+        },
+        {
+          "issued_at": "2026-12-08T18:44:48Z",
+          "target_time": "2026-12-11T18:44:48Z",
+          "lead_hours": 72,
+          "predicted": 29009.167,
+          "observed": 671.4008178710938,
+          "error_dex": 1.63555,
+          "ratio": 43.20693
         }
       ]
     }
