@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T06:02:09Z",
-  "model": "SWIFT-RB-ELECTRON-v0.2-3a898f72c7|SWIFT-CHARGE-v0.2-3d7afd2ab7",
+  "updated_at": "2026-12-13T21:54:30Z",
+  "model": "SWIFT-RB-ELECTRON-v0.2-e403205526|SWIFT-CHARGE-v0.2-3d7afd2ab7",
   "observation_rule": "Only docs/data/swift-charging/observed.json rows are verification truth; model outputs are never self-scored.",
   "nominal_lead_skill": {
     "surface": [
@@ -54,33 +54,33 @@
     "nominal_lead_skill": [
       {
         "nominal_lead_hours": 24,
-        "count": 93,
+        "count": 96,
         "status": "verified",
-        "mae_dex": 0.7043,
-        "bias_dex": -0.2128,
-        "rmse_dex": 0.9387,
-        "hit_rate_factor2": 28.0,
-        "hit_rate_factor3": 50.5
+        "mae_dex": 0.6886,
+        "bias_dex": -0.1998,
+        "rmse_dex": 0.9248,
+        "hit_rate_factor2": 29.2,
+        "hit_rate_factor3": 52.1
       },
       {
         "nominal_lead_hours": 48,
-        "count": 92,
+        "count": 93,
         "status": "verified",
-        "mae_dex": 0.6517,
-        "bias_dex": 0.0652,
-        "rmse_dex": 0.7951,
-        "hit_rate_factor2": 29.3,
-        "hit_rate_factor3": 45.7
+        "mae_dex": 0.6703,
+        "bias_dex": 0.0901,
+        "rmse_dex": 0.8284,
+        "hit_rate_factor2": 29.0,
+        "hit_rate_factor3": 45.2
       },
       {
         "nominal_lead_hours": 72,
-        "count": 59,
+        "count": 60,
         "status": "verified",
-        "mae_dex": 1.0018,
-        "bias_dex": -0.1047,
-        "rmse_dex": 1.2232,
-        "hit_rate_factor2": 15.3,
-        "hit_rate_factor3": 23.7
+        "mae_dex": 1.0352,
+        "bias_dex": -0.0528,
+        "rmse_dex": 1.274,
+        "hit_rate_factor2": 15.0,
+        "hit_rate_factor3": 23.3
       }
     ],
     "lead_pairs": {
@@ -921,6 +921,33 @@
           "observed": 431.2740783691406,
           "error_dex": 0.24267,
           "ratio": 1.74851
+        },
+        {
+          "issued_at": "2026-12-12T14:56:05Z",
+          "target_time": "2026-12-13T11:56:05Z",
+          "lead_hours": 21,
+          "predicted": 930.7305,
+          "observed": 857.43603515625,
+          "error_dex": 0.03562,
+          "ratio": 1.08548
+        },
+        {
+          "issued_at": "2026-12-12T14:56:05Z",
+          "target_time": "2026-12-13T14:56:05Z",
+          "lead_hours": 24,
+          "predicted": 1489.1428,
+          "observed": 717.1928100585938,
+          "error_dex": 0.3173,
+          "ratio": 2.07635
+        },
+        {
+          "issued_at": "2026-12-12T14:56:05Z",
+          "target_time": "2026-12-13T17:56:05Z",
+          "lead_hours": 27,
+          "predicted": 1771.7223,
+          "observed": 985.4395751953125,
+          "error_dex": 0.25477,
+          "ratio": 1.7979
         }
       ],
       "48h": [
@@ -1748,9 +1775,18 @@
           "target_time": "2026-12-13T05:59:43Z",
           "lead_hours": 48,
           "predicted": 6560.3118,
-          "observed": 483.375732421875,
-          "error_dex": 1.13264,
-          "ratio": 13.57187
+          "observed": 485.54547119140625,
+          "error_dex": 1.13069,
+          "ratio": 13.51122
+        },
+        {
+          "issued_at": "2026-12-11T05:59:43Z",
+          "target_time": "2026-12-13T08:59:43Z",
+          "lead_hours": 51,
+          "predicted": 133664.519,
+          "observed": 557.5238647460938,
+          "error_dex": 2.37975,
+          "ratio": 239.74672
         }
       ],
       "72h": [
@@ -2281,9 +2317,18 @@
           "target_time": "2026-12-13T06:50:44Z",
           "lead_hours": 69,
           "predicted": 213919.0312,
-          "observed": 483.375732421875,
-          "error_dex": 2.64596,
-          "ratio": 442.55228
+          "observed": 587.7025146484375,
+          "error_dex": 2.56109,
+          "ratio": 363.99203
+        },
+        {
+          "issued_at": "2026-12-10T09:50:44Z",
+          "target_time": "2026-12-13T09:50:44Z",
+          "lead_hours": 72,
+          "predicted": 776985.4839,
+          "observed": 633.3124389648438,
+          "error_dex": 3.08879,
+          "ratio": 1226.85966
         }
       ]
     }
