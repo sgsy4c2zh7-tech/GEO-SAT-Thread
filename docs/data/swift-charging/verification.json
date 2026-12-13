@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T14:56:05Z",
-  "model": "SWIFT-RB-ELECTRON-v0.2-88bd7b83e1|SWIFT-CHARGE-v0.2-3d7afd2ab7",
+  "updated_at": "2026-12-13T06:02:09Z",
+  "model": "SWIFT-RB-ELECTRON-v0.2-3a898f72c7|SWIFT-CHARGE-v0.2-3d7afd2ab7",
   "observation_rule": "Only docs/data/swift-charging/observed.json rows are verification truth; model outputs are never self-scored.",
   "nominal_lead_skill": {
     "surface": [
@@ -64,23 +64,23 @@
       },
       {
         "nominal_lead_hours": 48,
-        "count": 90,
+        "count": 92,
         "status": "verified",
-        "mae_dex": 0.6439,
-        "bias_dex": 0.0444,
-        "rmse_dex": 0.7896,
-        "hit_rate_factor2": 30.0,
-        "hit_rate_factor3": 46.7
+        "mae_dex": 0.6517,
+        "bias_dex": 0.0652,
+        "rmse_dex": 0.7951,
+        "hit_rate_factor2": 29.3,
+        "hit_rate_factor3": 45.7
       },
       {
         "nominal_lead_hours": 72,
-        "count": 58,
+        "count": 59,
         "status": "verified",
-        "mae_dex": 0.9735,
-        "bias_dex": -0.1521,
-        "rmse_dex": 1.1838,
-        "hit_rate_factor2": 15.5,
-        "hit_rate_factor3": 24.1
+        "mae_dex": 1.0018,
+        "bias_dex": -0.1047,
+        "rmse_dex": 1.2232,
+        "hit_rate_factor2": 15.3,
+        "hit_rate_factor3": 23.7
       }
     ],
     "lead_pairs": {
@@ -1733,6 +1733,24 @@
           "observed": 511.80487060546875,
           "error_dex": 1.77657,
           "ratio": 59.78132
+        },
+        {
+          "issued_at": "2026-12-11T05:59:43Z",
+          "target_time": "2026-12-13T02:59:43Z",
+          "lead_hours": 45,
+          "predicted": 2883.8771,
+          "observed": 382.110595703125,
+          "error_dex": 0.87779,
+          "ratio": 7.54723
+        },
+        {
+          "issued_at": "2026-12-11T05:59:43Z",
+          "target_time": "2026-12-13T05:59:43Z",
+          "lead_hours": 48,
+          "predicted": 6560.3118,
+          "observed": 483.375732421875,
+          "error_dex": 1.13264,
+          "ratio": 13.57187
         }
       ],
       "72h": [
@@ -2257,6 +2275,15 @@
           "observed": 671.4008178710938,
           "error_dex": 1.63555,
           "ratio": 43.20693
+        },
+        {
+          "issued_at": "2026-12-10T09:50:44Z",
+          "target_time": "2026-12-13T06:50:44Z",
+          "lead_hours": 69,
+          "predicted": 213919.0312,
+          "observed": 483.375732421875,
+          "error_dex": 2.64596,
+          "ratio": 442.55228
         }
       ]
     }
