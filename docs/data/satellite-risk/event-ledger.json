@@ -1,7 +1,75 @@
 {
   "schema_version": "SWIFT-GEO-SAT-EVENT-LEDGER-v0.4",
-  "updated_at": "2026-12-15T05:41:53.597801Z",
+  "updated_at": "2026-12-16T01:33:56.826399Z",
   "events": [
+    {
+      "issued_at": "2026-12-15T19:30:00Z",
+      "title": "Product Anomaly/Outage: GOES-18/19 All Products Delivered to NSOF OPS PDA - Issued: December 15, 2026 1930Z",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-12T19:30:00Z",
+          "window_end": "2026-12-15T19:30:00Z",
+          "max_wind_kms": 515.23,
+          "max_kp": 3.67,
+          "min_bz_nt": -8.94,
+          "n_wind": 7295,
+          "n_kp": 21,
+          "n_bz": 7559
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 48.2,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": null,
+          "bz_nt": null,
+          "wind_kms": null
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": null,
+            "max_kp": null,
+            "min_bz_nt": null,
+            "n_wind": 0,
+            "n_kp": 0,
+            "n_bz": 0
+          },
+          "24": {
+            "max_wind_kms": 515.23,
+            "max_kp": 3.67,
+            "min_bz_nt": -7.87,
+            "n_wind": 1869,
+            "n_kp": 5,
+            "n_bz": 1920
+          },
+          "72": {
+            "max_wind_kms": 515.23,
+            "max_kp": 3.67,
+            "min_bz_nt": -8.94,
+            "n_wind": 7295,
+            "n_kp": 21,
+            "n_bz": 7559
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
     {
       "issued_at": "2026-12-13T21:28:00Z",
       "title": "Product Anomaly/Outage: Update #1: SOLAR-1 Outage GOES-18, GOES-19 - Issued: December 13, 2026 2128Z",
@@ -4854,7 +4922,7 @@
           "max_kp": 3.0,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 12,
+          "n_kp": 4,
           "n_bz": 0
         },
         "flags": {
@@ -4886,7 +4954,7 @@
             "max_kp": 3.0,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 8,
+            "n_kp": 4,
             "n_bz": 0
           },
           "72": {
@@ -4894,7 +4962,7 @@
             "max_kp": 3.0,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 12,
+            "n_kp": 4,
             "n_bz": 0
           }
         },
@@ -4919,10 +4987,10 @@
           "window_start": "2026-06-15T20:54:00Z",
           "window_end": "2026-06-18T20:54:00Z",
           "max_wind_kms": null,
-          "max_kp": 2.0,
+          "max_kp": 1.33,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 10,
+          "n_kp": 2,
           "n_bz": 0
         },
         "flags": {
@@ -4951,18 +5019,18 @@
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 2.0,
+            "max_kp": 1.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 8,
+            "n_kp": 2,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 2.0,
+            "max_kp": 1.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 10,
+            "n_kp": 2,
             "n_bz": 0
           }
         },
@@ -4987,10 +5055,10 @@
           "window_start": "2026-06-15T20:10:00Z",
           "window_end": "2026-06-18T20:10:00Z",
           "max_wind_kms": null,
-          "max_kp": 2.0,
+          "max_kp": 1.33,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 10,
+          "n_kp": 2,
           "n_bz": 0
         },
         "flags": {
@@ -5019,18 +5087,18 @@
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 2.0,
+            "max_kp": 1.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 8,
+            "n_kp": 2,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 2.0,
+            "max_kp": 1.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 10,
+            "n_kp": 2,
             "n_bz": 0
           }
         },
@@ -5055,10 +5123,10 @@
           "window_start": "2026-06-15T18:35:00Z",
           "window_end": "2026-06-18T18:35:00Z",
           "max_wind_kms": null,
-          "max_kp": 2.0,
+          "max_kp": 1.33,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 10,
+          "n_kp": 2,
           "n_bz": 0
         },
         "flags": {
@@ -5087,18 +5155,18 @@
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 2.0,
+            "max_kp": 1.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 8,
+            "n_kp": 2,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 2.0,
+            "max_kp": 1.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 10,
+            "n_kp": 2,
             "n_bz": 0
           }
         },
@@ -11601,6 +11669,27 @@
       "satellites": [
         "GOES-18",
         "GOES-19"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      },
+      "space_weather_windows": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      }
+    },
+    {
+      "issued_at": null,
+      "title": "Product Anomaly/Outage: GOES-18/19 All Products Delivered to NSOF OPS",
+      "satellites": [
+        "GOES-18"
       ],
       "scope": "product/data",
       "nature": "anomaly/outage",
