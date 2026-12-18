@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T09:18:17.992988+00:00",
-  "stamp": "2026-12-18T0900Z",
+  "generated_at": "2026-12-18T17:32:41.835226+00:00",
+  "stamp": "2026-12-18T1700Z",
   "source": "NASA DONKI",
   "startDate": "2026-12-04",
   "endDate": "2026-12-18",
@@ -9,12 +9,12 @@
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 51,
+  "total_count": 53,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CMEAnalysis?startDate=2026-12-04&endDate=2026-12-18&api_key=NASA_API_KEY",
-      "count": 21,
+      "count": 22,
       "data": [
         {
           "catalog": "M2M_CATALOG",
@@ -519,6 +519,30 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50051/-1",
           "submissionTime": "2026-12-17T14:39Z",
           "versionId": 1
+        },
+        {
+          "catalog": "M2M_CATALOG",
+          "isMostAccurate": true,
+          "time21_5": "2026-12-18T21:23Z",
+          "latitude": -16.0,
+          "longitude": 138.0,
+          "halfAngle": 23.0,
+          "speed": 349.0,
+          "type": "S",
+          "associatedCMEID": "2026-12-18T12:12:00-CME-001",
+          "associatedCMEstartTime": "2026-12-18T12:12Z",
+          "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50055/-1",
+          "featureCode": "LE",
+          "dataLevel": "0",
+          "measurementTechnique": "SWPC_CAT",
+          "imageType": "running difference",
+          "tilt": null,
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 6.7,
+          "note": "Measurement based on the best fit between SOHO LASCO C2 and limited STEREO A COR2 imagery in SWPC_CAT as well as the potential source location.",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50056/-1",
+          "submissionTime": "2026-12-18T17:12Z",
+          "versionId": 1
         }
       ],
       "error": null
@@ -526,7 +550,7 @@
     "cme": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-12-04&endDate=2026-12-18&api_key=NASA_API_KEY",
-      "count": 30,
+      "count": 31,
       "data": [
         {
           "activityID": "2026-12-04T18:48:00-CME-001",
@@ -1351,10 +1375,10 @@
               "displayName": "SOHO: LASCO/C2"
             },
             {
-              "displayName": "SOHO: LASCO/C3"
+              "displayName": "GOES: CCOR-1"
             },
             {
-              "displayName": "GOES: CCOR-1"
+              "displayName": "SOHO: LASCO/C3"
             }
           ],
           "sourceLocation": "",
@@ -2587,10 +2611,10 @@
               "displayName": "SOHO: LASCO/C3"
             },
             {
-              "displayName": "STEREO A: SECCHI/COR2"
+              "displayName": "GOES: CCOR-1"
             },
             {
-              "displayName": "GOES: CCOR-1"
+              "displayName": "STEREO A: SECCHI/COR2"
             }
           ],
           "sourceLocation": "",
@@ -2930,10 +2954,10 @@
               "displayName": "SOHO: LASCO/C3"
             },
             {
-              "displayName": "GOES: CCOR-1"
+              "displayName": "STEREO A: SECCHI/COR2"
             },
             {
-              "displayName": "STEREO A: SECCHI/COR2"
+              "displayName": "GOES: CCOR-1"
             }
           ],
           "sourceLocation": "",
@@ -3038,13 +3062,13 @@
               "displayName": "SOHO: LASCO/C2"
             },
             {
-              "displayName": "SOHO: LASCO/C3"
-            },
-            {
               "displayName": "STEREO A: SECCHI/COR2"
             },
             {
               "displayName": "GOES: CCOR-1"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
             }
           ],
           "sourceLocation": "",
@@ -3246,13 +3270,13 @@
               "displayName": "SOHO: LASCO/C2"
             },
             {
-              "displayName": "SOHO: LASCO/C3"
-            },
-            {
               "displayName": "STEREO A: SECCHI/COR2"
             },
             {
               "displayName": "GOES: CCOR-1"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
             }
           ],
           "sourceLocation": "",
@@ -3649,10 +3673,10 @@
               "displayName": "STEREO A: SECCHI/COR2"
             },
             {
-              "displayName": "SOHO: LASCO/C2"
+              "displayName": "SOHO: LASCO/C3"
             },
             {
-              "displayName": "SOHO: LASCO/C3"
+              "displayName": "SOHO: LASCO/C2"
             },
             {
               "displayName": "GOES: CCOR-1"
@@ -3955,6 +3979,58 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50053/-1",
           "submissionTime": "2026-12-17T19:54Z",
           "versionId": 1
+        },
+        {
+          "activityID": "2026-12-18T12:12:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-18T12:12Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "STEREO A: SECCHI/COR2"
+            }
+          ],
+          "sourceLocation": "S10W130",
+          "activeRegionNum": null,
+          "note": "This is a faint CME seen to the SW in SOHO LASCO C2. The CME is not clearly visible in SOHO LASCO C3 or GOES CCOR-1 imagery. The CME may potentially be faintly seen to the west in two frames of STEREO A COR2 imagery before a data gap starting at 2026-12-18T12:23Z. The potential source is not clear but may be a small eruption seen from the point of view of STEREO A EUV 195 imagery as brightening and moving field lines starting at 2026-12-18T08:08Z around S10W130. This eruption appears to be in the vicinity of Active Region 14588 which rotated off of the Earth facing disk on 2026-12-16.",
+          "morphologyKeywords": [],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines",
+            "Brightening"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-18T21:23Z",
+              "latitude": -16.0,
+              "longitude": 138.0,
+              "halfAngle": 23.0,
+              "speed": 349.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "SWPC_CAT",
+              "note": "Measurement based on the best fit between SOHO LASCO C2 and limited STEREO A COR2 imagery in SWPC_CAT as well as the potential source location.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 6.7,
+              "tilt": null,
+              "submissionTime": "2026-12-18T17:12Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50056/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50055/-1",
+          "submissionTime": "2026-12-18T17:13Z",
+          "versionId": 2
         }
       ],
       "error": null
