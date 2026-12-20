@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:08:59Z",
+  "updated_at": "2026-12-19T23:56:16Z",
   "model": "SWIFT CME Wind Boost Learner",
   "definition": "observed_delta_v = max(0, post_arrival_peak_speed - pre_arrival_median_speed)",
   "windows": {
@@ -8,8 +8,8 @@
   },
   "sample_count": 68,
   "global": {
-    "intercept": 120.9062,
-    "speed_geometry_slope": -0.00421,
+    "intercept": 122.9314,
+    "speed_geometry_slope": -0.030789,
     "formula": "delta_v = class_median*0.55 + max(0, intercept + slope*(speed-500)*geometry)*0.45"
   },
   "by_impact_class": {
@@ -21,8 +21,8 @@
     },
     "CORE-HIT": {
       "count": 7,
-      "median_delta_v": 101.37,
-      "mean_delta_v": 91.92,
+      "median_delta_v": 112.05,
+      "mean_delta_v": 112.92,
       "default_used": false
     },
     "BODY-HIT": {
@@ -138,28 +138,6 @@
       "observed_delta_v": 85.69,
       "pre_count": 541,
       "post_count": 1081
-    },
-    {
-      "id": "2026-11-21T16:12:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "MISS",
-      "earth_candidate": false,
-      "confidence": 0.02,
-      "geometry_multiplier": 0.0,
-      "t0": "2026-11-21T16:12:00Z",
-      "arrival_time": "2026-11-26T10:13:28Z",
-      "transit_hours": 114.02,
-      "speed": 328.0,
-      "effective_speed": 82.0,
-      "half_angle": 11.0,
-      "longitude": 0.0,
-      "latitude": 55.0,
-      "angular_separation": 55.0,
-      "baseline_speed": 345.49,
-      "post_peak_speed": 351.18,
-      "observed_delta_v": 5.69,
-      "pre_count": 526,
-      "post_count": 1071
     },
     {
       "id": "2026-11-25T00:00:00-CME-001",
@@ -290,28 +268,6 @@
       "baseline_speed": 327.38,
       "post_peak_speed": 647.79,
       "observed_delta_v": 320.4,
-      "pre_count": 540,
-      "post_count": 1085
-    },
-    {
-      "id": "2026-11-21T20:24:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "MISS",
-      "earth_candidate": false,
-      "confidence": 0.02,
-      "geometry_multiplier": 0.0,
-      "t0": "2026-11-21T20:24:00Z",
-      "arrival_time": "2026-11-28T02:00:01Z",
-      "transit_hours": 149.6,
-      "speed": 209.0,
-      "effective_speed": 52.2,
-      "half_angle": 12.0,
-      "longitude": 0.0,
-      "latitude": 48.0,
-      "angular_separation": 48.0,
-      "baseline_speed": 332.7,
-      "post_peak_speed": 648.01,
-      "observed_delta_v": 315.31,
       "pre_count": 540,
       "post_count": 1085
     },
@@ -1542,10 +1498,54 @@
       "latitude": 10.0,
       "angular_separation": 10.0,
       "baseline_speed": 348.24,
-      "post_peak_speed": 351.95,
-      "observed_delta_v": 3.71,
+      "post_peak_speed": 498.99,
+      "observed_delta_v": 150.75,
       "pre_count": 540,
-      "post_count": 1006
+      "post_count": 1493
+    },
+    {
+      "id": "2026-12-14T06:24:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "MISS",
+      "earth_candidate": false,
+      "confidence": 0.02,
+      "geometry_multiplier": 0.0,
+      "t0": "2026-12-14T06:24:00Z",
+      "arrival_time": "2026-12-19T18:05:25Z",
+      "transit_hours": 131.69,
+      "speed": 284.0,
+      "effective_speed": 71.0,
+      "half_angle": 10.0,
+      "longitude": -54.0,
+      "latitude": -5.0,
+      "angular_separation": 54.16,
+      "baseline_speed": 316.53,
+      "post_peak_speed": 464.25,
+      "observed_delta_v": 147.72,
+      "pre_count": 968,
+      "post_count": 692
+    },
+    {
+      "id": "2026-12-15T13:45:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "MISS",
+      "earth_candidate": false,
+      "confidence": 0.02,
+      "geometry_multiplier": 0.0,
+      "t0": "2026-12-15T13:45:00Z",
+      "arrival_time": "2026-12-19T18:49:52Z",
+      "transit_hours": 101.08,
+      "speed": 370.0,
+      "effective_speed": 92.5,
+      "half_angle": 10.0,
+      "longitude": -70.0,
+      "latitude": 35.0,
+      "angular_separation": 73.73,
+      "baseline_speed": 316.75,
+      "post_peak_speed": 464.25,
+      "observed_delta_v": 147.5,
+      "pre_count": 968,
+      "post_count": 604
     }
   ]
 }
