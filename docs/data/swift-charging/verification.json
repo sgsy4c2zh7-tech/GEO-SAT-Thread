@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T05:16:40Z",
-  "model": "SWIFT-RB-ELECTRON-v0.2-34795964e6|SWIFT-CHARGE-v0.2-3d7afd2ab7",
+  "updated_at": "2026-12-20T12:34:41Z",
+  "model": "SWIFT-RB-ELECTRON-v0.2-068424046b|SWIFT-CHARGE-v0.2-3d7afd2ab7",
   "observation_rule": "Only docs/data/swift-charging/observed.json rows are verification truth; model outputs are never self-scored.",
   "nominal_lead_skill": {
     "surface": [
@@ -54,64 +54,37 @@
     "nominal_lead_skill": [
       {
         "nominal_lead_hours": 24,
-        "count": 97,
+        "count": 94,
         "status": "verified",
-        "mae_dex": 0.4794,
-        "bias_dex": -0.0426,
-        "rmse_dex": 0.6594,
-        "hit_rate_factor2": 40.2,
-        "hit_rate_factor3": 62.9
+        "mae_dex": 0.4808,
+        "bias_dex": -0.0579,
+        "rmse_dex": 0.6651,
+        "hit_rate_factor2": 41.5,
+        "hit_rate_factor3": 63.8
       },
       {
         "nominal_lead_hours": 48,
-        "count": 93,
+        "count": 96,
         "status": "verified",
-        "mae_dex": 0.5347,
-        "bias_dex": 0.169,
-        "rmse_dex": 0.6877,
-        "hit_rate_factor2": 37.6,
-        "hit_rate_factor3": 57.0
+        "mae_dex": 0.5493,
+        "bias_dex": 0.1324,
+        "rmse_dex": 0.7001,
+        "hit_rate_factor2": 36.5,
+        "hit_rate_factor3": 55.2
       },
       {
         "nominal_lead_hours": 72,
         "count": 62,
         "status": "verified",
-        "mae_dex": 1.1041,
-        "bias_dex": 0.2404,
-        "rmse_dex": 1.3974,
+        "mae_dex": 1.1025,
+        "bias_dex": 0.2387,
+        "rmse_dex": 1.3969,
         "hit_rate_factor2": 14.5,
         "hit_rate_factor3": 25.8
       }
     ],
     "lead_pairs": {
       "24h": [
-        {
-          "issued_at": "2026-11-19T02:41:00Z",
-          "target_time": "2026-11-20T05:41:00Z",
-          "lead_hours": 27,
-          "predicted": 527.4936,
-          "observed": 170.5410614013672,
-          "error_dex": 0.49039,
-          "ratio": 3.09306
-        },
-        {
-          "issued_at": "2026-11-19T11:52:04Z",
-          "target_time": "2026-11-20T08:52:04Z",
-          "lead_hours": 21,
-          "predicted": 628.7596,
-          "observed": 297.682373046875,
-          "error_dex": 0.32473,
-          "ratio": 2.11218
-        },
-        {
-          "issued_at": "2026-11-19T11:52:04Z",
-          "target_time": "2026-11-20T11:52:04Z",
-          "lead_hours": 24,
-          "predicted": 983.6467,
-          "observed": 315.5813293457031,
-          "error_dex": 0.49373,
-          "ratio": 3.11694
-        },
         {
           "issued_at": "2026-11-19T11:52:04Z",
           "target_time": "2026-11-20T14:52:04Z",
@@ -1796,6 +1769,33 @@
           "observed": 202.62042236328125,
           "error_dex": -0.95635,
           "ratio": 0.11057
+        },
+        {
+          "issued_at": "2026-12-18T09:50:47Z",
+          "target_time": "2026-12-20T06:50:47Z",
+          "lead_hours": 45,
+          "predicted": 18.4038,
+          "observed": 141.1818389892578,
+          "error_dex": -0.88487,
+          "ratio": 0.13036
+        },
+        {
+          "issued_at": "2026-12-18T09:50:47Z",
+          "target_time": "2026-12-20T09:50:47Z",
+          "lead_hours": 48,
+          "predicted": 16.3437,
+          "observed": 140.010009765625,
+          "error_dex": -0.93281,
+          "ratio": 0.11673
+        },
+        {
+          "issued_at": "2026-12-18T09:50:47Z",
+          "target_time": "2026-12-20T12:50:47Z",
+          "lead_hours": 51,
+          "predicted": 16.9445,
+          "observed": 261.7607116699219,
+          "error_dex": -1.18888,
+          "ratio": 0.06473
         }
       ],
       "72h": [
@@ -2353,9 +2353,9 @@
           "target_time": "2026-12-20T06:13:22Z",
           "lead_hours": 72,
           "predicted": 295.9266,
-          "observed": 108.53439331054688,
-          "error_dex": 0.43562,
-          "ratio": 2.72657
+          "observed": 137.1343231201172,
+          "error_dex": 0.33404,
+          "ratio": 2.15793
         }
       ]
     }

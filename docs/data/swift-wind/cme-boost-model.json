@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-20T05:15:37Z",
+  "updated_at": "2026-12-20T12:33:36Z",
   "model": "SWIFT CME Wind Boost Learner",
   "definition": "observed_delta_v = max(0, post_arrival_peak_speed - pre_arrival_median_speed)",
   "windows": {
     "pre_baseline": "arrival-12h to arrival-3h median",
     "post_peak": "arrival to arrival+18h max"
   },
-  "sample_count": 68,
+  "sample_count": 69,
   "global": {
-    "intercept": 122.9951,
-    "speed_geometry_slope": -0.030908,
+    "intercept": 121.0497,
+    "speed_geometry_slope": -0.015526,
     "formula": "delta_v = class_median*0.55 + max(0, intercept + slope*(speed-500)*geometry)*0.45"
   },
   "by_impact_class": {
     "ENLIL-HIT": {
-      "count": 9,
-      "median_delta_v": 152.7,
-      "mean_delta_v": 140.65,
+      "count": 10,
+      "median_delta_v": 140.75,
+      "mean_delta_v": 126.58,
       "default_used": false
     },
     "CORE-HIT": {
@@ -1519,11 +1519,11 @@
       "longitude": -54.0,
       "latitude": -5.0,
       "angular_separation": 54.16,
-      "baseline_speed": 316.39,
+      "baseline_speed": 316.4,
       "post_peak_speed": 466.25,
-      "observed_delta_v": 149.86,
+      "observed_delta_v": 149.85,
       "pre_count": 968,
-      "post_count": 1330
+      "post_count": 2104
     },
     {
       "id": "2026-12-15T13:45:00-CME-001",
@@ -1541,11 +1541,33 @@
       "longitude": -70.0,
       "latitude": 35.0,
       "angular_separation": 73.73,
-      "baseline_speed": 316.62,
+      "baseline_speed": 316.66,
       "post_peak_speed": 466.25,
-      "observed_delta_v": 149.62,
+      "observed_delta_v": 149.59,
       "pre_count": 968,
-      "post_count": 1242
+      "post_count": 2064
+    },
+    {
+      "id": "2026-12-17T02:53:00-CME-001",
+      "source": "DONKI",
+      "impact_class": "ENLIL-HIT",
+      "earth_candidate": true,
+      "confidence": 1.0,
+      "geometry_multiplier": 1.0,
+      "t0": "2026-12-17T02:53:00Z",
+      "arrival_time": "2026-12-20T10:00:00Z",
+      "transit_hours": 79.12,
+      "speed": 390.0,
+      "effective_speed": 390.0,
+      "half_angle": 30.0,
+      "longitude": -4.0,
+      "latitude": 9.0,
+      "angular_separation": 9.84,
+      "baseline_speed": 398.93,
+      "post_peak_speed": 394.7,
+      "observed_delta_v": 0.0,
+      "pre_count": 1081,
+      "post_count": 298
     }
   ]
 }
