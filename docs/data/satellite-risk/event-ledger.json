@@ -1,7 +1,143 @@
 {
   "schema_version": "SWIFT-GEO-SAT-EVENT-LEDGER-v0.4",
-  "updated_at": "2026-12-21T09:40:30.799163Z",
+  "updated_at": "2026-12-21T19:27:18.326674Z",
   "events": [
+    {
+      "issued_at": "2026-12-21T16:49:00Z",
+      "title": "Product Outage/Anomaly: Correction: GOES-18 Intermediate Cloud Top Height Full Disk - Issued: December 21, 2026 1649Z",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-18T16:49:00Z",
+          "window_end": "2026-12-21T16:49:00Z",
+          "max_wind_kms": 660.08,
+          "max_kp": 3.0,
+          "min_bz_nt": -7.56,
+          "n_wind": 6211,
+          "n_kp": 18,
+          "n_bz": 3237
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 51.9,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": null,
+          "bz_nt": null,
+          "wind_kms": null
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": null,
+            "max_kp": null,
+            "min_bz_nt": null,
+            "n_wind": 0,
+            "n_kp": 0,
+            "n_bz": 0
+          },
+          "24": {
+            "max_wind_kms": 369.34,
+            "max_kp": 3.0,
+            "min_bz_nt": -5.81,
+            "n_wind": 908,
+            "n_kp": 2,
+            "n_bz": 457
+          },
+          "72": {
+            "max_wind_kms": 660.08,
+            "max_kp": 3.0,
+            "min_bz_nt": -7.56,
+            "n_wind": 6211,
+            "n_kp": 18,
+            "n_bz": 3237
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
+    {
+      "issued_at": "2026-12-21T16:21:00Z",
+      "title": "Product Outage/Anomaly: GOES-18 Intermediate Cloud Top Height Full Disk - Issued: December 21, 2026 1621Z",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-18T16:21:00Z",
+          "window_end": "2026-12-21T16:21:00Z",
+          "max_wind_kms": 660.08,
+          "max_kp": 3.0,
+          "min_bz_nt": -7.56,
+          "n_wind": 6240,
+          "n_kp": 18,
+          "n_bz": 3267
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 51.9,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": null,
+          "bz_nt": null,
+          "wind_kms": null
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": null,
+            "max_kp": null,
+            "min_bz_nt": null,
+            "n_wind": 0,
+            "n_kp": 0,
+            "n_bz": 0
+          },
+          "24": {
+            "max_wind_kms": 369.34,
+            "max_kp": 3.0,
+            "min_bz_nt": -5.81,
+            "n_wind": 964,
+            "n_kp": 2,
+            "n_bz": 485
+          },
+          "72": {
+            "max_wind_kms": 660.08,
+            "max_kp": 3.0,
+            "min_bz_nt": -7.56,
+            "n_wind": 6240,
+            "n_kp": 18,
+            "n_bz": 3267
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
     {
       "issued_at": "2026-12-15T19:30:00Z",
       "title": "Product Anomaly/Outage: GOES-18/19 All Products Delivered to NSOF OPS PDA - Issued: December 15, 2026 1930Z",
@@ -11688,6 +11824,48 @@
     {
       "issued_at": null,
       "title": "Product Anomaly/Outage: GOES-18/19 All Products Delivered to NSOF OPS",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      },
+      "space_weather_windows": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      }
+    },
+    {
+      "issued_at": null,
+      "title": "Product Outage/Anomaly: Correction: GOES-18 Intermediate Cloud Top",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      },
+      "space_weather_windows": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      }
+    },
+    {
+      "issued_at": null,
+      "title": "Product Outage/Anomaly: GOES-18 Intermediate Cloud Top Height Full",
       "satellites": [
         "GOES-18"
       ],
