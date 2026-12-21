@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-20T12:33:36Z",
+  "updated_at": "2026-12-21T00:28:30Z",
   "model": "SWIFT CME Wind Boost Learner",
   "definition": "observed_delta_v = max(0, post_arrival_peak_speed - pre_arrival_median_speed)",
   "windows": {
     "pre_baseline": "arrival-12h to arrival-3h median",
     "post_peak": "arrival to arrival+18h max"
   },
-  "sample_count": 69,
+  "sample_count": 65,
   "global": {
-    "intercept": 121.0497,
-    "speed_geometry_slope": -0.015526,
+    "intercept": 124.1131,
+    "speed_geometry_slope": -0.003936,
     "formula": "delta_v = class_median*0.55 + max(0, intercept + slope*(speed-500)*geometry)*0.45"
   },
   "by_impact_class": {
@@ -26,9 +26,9 @@
       "default_used": false
     },
     "BODY-HIT": {
-      "count": 3,
-      "median_delta_v": 59.63,
-      "mean_delta_v": 56.05,
+      "count": 2,
+      "median_delta_v": 54.26,
+      "mean_delta_v": 54.26,
       "default_used": false
     },
     "FLANK-HIT": {
@@ -51,94 +51,6 @@
     }
   },
   "samples": [
-    {
-      "id": "2026-11-22T03:48:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "MISS",
-      "earth_candidate": false,
-      "confidence": 0.02,
-      "geometry_multiplier": 0.0,
-      "t0": "2026-11-22T03:48:00Z",
-      "arrival_time": "2026-11-24T10:57:44Z",
-      "transit_hours": 55.16,
-      "speed": 678.0,
-      "effective_speed": 169.5,
-      "half_angle": 12.0,
-      "longitude": -66.0,
-      "latitude": 36.0,
-      "angular_separation": 70.79,
-      "baseline_speed": 324.73,
-      "post_peak_speed": 383.85,
-      "observed_delta_v": 59.12,
-      "pre_count": 486,
-      "post_count": 1080
-    },
-    {
-      "id": "2026-11-22T03:48:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "BODY-HIT",
-      "earth_candidate": true,
-      "confidence": 0.728,
-      "geometry_multiplier": 0.647,
-      "t0": "2026-11-22T03:48:00Z",
-      "arrival_time": "2026-11-24T11:30:16Z",
-      "transit_hours": 55.7,
-      "speed": 746.0,
-      "effective_speed": 482.9,
-      "half_angle": 37.0,
-      "longitude": 0.0,
-      "latitude": 29.0,
-      "angular_separation": 29.0,
-      "baseline_speed": 324.22,
-      "post_peak_speed": 383.85,
-      "observed_delta_v": 59.63,
-      "pre_count": 519,
-      "post_count": 1080
-    },
-    {
-      "id": "2026-11-22T07:48:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "MISS",
-      "earth_candidate": false,
-      "confidence": 0.02,
-      "geometry_multiplier": 0.0,
-      "t0": "2026-11-22T07:48:00Z",
-      "arrival_time": "2026-11-24T15:17:23Z",
-      "transit_hours": 55.49,
-      "speed": 674.0,
-      "effective_speed": 168.5,
-      "half_angle": 11.0,
-      "longitude": -73.0,
-      "latitude": 28.0,
-      "angular_separation": 75.04,
-      "baseline_speed": 318.66,
-      "post_peak_speed": 392.59,
-      "observed_delta_v": 73.93,
-      "pre_count": 542,
-      "post_count": 1081
-    },
-    {
-      "id": "2026-11-22T07:48:00-CME-001",
-      "source": "DONKI",
-      "impact_class": "MISS",
-      "earth_candidate": false,
-      "confidence": 0.02,
-      "geometry_multiplier": 0.0,
-      "t0": "2026-11-22T07:48:00Z",
-      "arrival_time": "2026-11-24T17:09:43Z",
-      "transit_hours": 57.36,
-      "speed": 652.0,
-      "effective_speed": 163.0,
-      "half_angle": 34.0,
-      "longitude": -65.0,
-      "latitude": 24.0,
-      "angular_separation": 67.29,
-      "baseline_speed": 319.36,
-      "post_peak_speed": 405.05,
-      "observed_delta_v": 85.69,
-      "pre_count": 541,
-      "post_count": 1081
-    },
     {
       "id": "2026-11-25T00:00:00-CME-001",
       "source": "DONKI",
@@ -1545,7 +1457,7 @@
       "post_peak_speed": 466.25,
       "observed_delta_v": 149.59,
       "pre_count": 968,
-      "post_count": 2064
+      "post_count": 2104
     },
     {
       "id": "2026-12-17T02:53:00-CME-001",
@@ -1567,7 +1479,7 @@
       "post_peak_speed": 394.7,
       "observed_delta_v": 0.0,
       "pre_count": 1081,
-      "post_count": 298
+      "post_count": 1713
     }
   ]
 }
