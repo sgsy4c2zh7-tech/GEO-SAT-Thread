@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T04:51:25.727009+00:00",
-  "stamp": "2026-12-21T0400Z",
+  "generated_at": "2026-12-21T14:41:24.120036+00:00",
+  "stamp": "2026-12-21T1400Z",
   "source": "NASA DONKI",
   "startDate": "2026-12-07",
   "endDate": "2026-12-21",
@@ -9,7 +9,7 @@
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 55,
+  "total_count": 56,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
@@ -526,7 +526,7 @@
     "cme": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-12-07&endDate=2026-12-21&api_key=NASA_API_KEY",
-      "count": 34,
+      "count": 35,
       "data": [
         {
           "activityID": "2026-12-09T01:48:00-CME-001",
@@ -4210,6 +4210,64 @@
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50095/-1",
           "submissionTime": "2026-12-20T20:42Z",
+          "versionId": 1
+        },
+        {
+          "activityID": "2026-12-21T03:48:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-21T03:48Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "Faint CME observed to the NE in SOHO LASCO C2, faintly in LASCO C3 and GOES CCOR-1, and not in STEREO A COR2. The source is filament ejecta over the NE limb in SDO AIA 304 and GOES SUVI 304 starting around 2026-12-21T03:42Z, also observed as field line movement in SDO AIA 171/193 and GOES SUVI 171/195/284 as early as 2026-12-21T03:06Z. The filament appears to largely reabsorb to the disk.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Filament eruption",
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Likely deflection of the event within the FOV",
+            "Faint event; may affect type assignment",
+            "Prominence material (filamentary structures)"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-21T18:32Z",
+              "latitude": 50.0,
+              "longitude": null,
+              "halfAngle": 29.0,
+              "speed": 251.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "SOHO LASCO C2 only plane-of-sky due to the faint front and no COR2A visibility for triangulation.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 4.9,
+              "tilt": null,
+              "submissionTime": "2026-12-21T13:46Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50098/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50097/-1",
+          "submissionTime": "2026-12-21T13:45Z",
           "versionId": 1
         }
       ],
