@@ -1,7 +1,75 @@
 {
   "schema_version": "SWIFT-GEO-SAT-EVENT-LEDGER-v0.4",
-  "updated_at": "2026-12-22T22:27:27.049174Z",
+  "updated_at": "2026-12-23T02:56:26.563450Z",
   "events": [
+    {
+      "issued_at": "2026-12-22T22:49:00Z",
+      "title": "Product Anomaly/Outage:Update#1 GOES-19 SUVI, EXIS & CCOR-1 Issued: December 22, 2026 2249Z",
+      "satellites": [
+        "GOES-19"
+      ],
+      "scope": "instrument/product",
+      "nature": "anomaly/outage",
+      "issue_category": "INSTRUMENT",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-19T22:49:00Z",
+          "window_end": "2026-12-22T22:49:00Z",
+          "max_wind_kms": 1082.46,
+          "max_kp": 3.0,
+          "min_bz_nt": -5.81,
+          "n_wind": 5472,
+          "n_kp": 24,
+          "n_bz": 2830
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 49.2,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": 0.67,
+          "bz_nt": -1.29,
+          "wind_kms": 323.58
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": 333.81,
+            "max_kp": 0.67,
+            "min_bz_nt": -2.18,
+            "n_wind": 721,
+            "n_kp": 2,
+            "n_bz": 361
+          },
+          "24": {
+            "max_wind_kms": 1082.46,
+            "max_kp": 1.0,
+            "min_bz_nt": -2.94,
+            "n_wind": 2471,
+            "n_kp": 8,
+            "n_bz": 1289
+          },
+          "72": {
+            "max_wind_kms": 1082.46,
+            "max_kp": 3.0,
+            "min_bz_nt": -5.81,
+            "n_wind": 5472,
+            "n_kp": 24,
+            "n_bz": 2830
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
     {
       "issued_at": "2026-12-22T09:17:00Z",
       "title": "Product Anomaly/Outage: GOES-19 SUVI, EXIS & CCOR-1 Issued: December 22, 2026 0917Z",
@@ -19,52 +87,52 @@
         "metrics": {
           "window_start": "2026-12-19T09:17:00Z",
           "window_end": "2026-12-22T09:17:00Z",
-          "max_wind_kms": 466.25,
+          "max_wind_kms": 1082.46,
           "max_kp": 3.0,
           "min_bz_nt": -6.5,
-          "n_wind": 4547,
-          "n_kp": 12,
-          "n_bz": 2358
+          "n_wind": 5431,
+          "n_kp": 24,
+          "n_bz": 2830
         },
         "flags": {
-          "wind_ge_500": false,
+          "wind_ge_500": true,
           "kp_ge_5": false,
           "bz_le_minus5": true
         },
-        "association_score_0_100": 31.5,
+        "association_score_0_100": 51.6,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
         "covered": true,
         "at_event": {
-          "kp": null,
-          "bz_nt": null,
-          "wind_kms": null
+          "kp": 0.67,
+          "bz_nt": 0.47,
+          "wind_kms": 318.59
         },
         "windows": {
           "6": {
-            "max_wind_kms": null,
-            "max_kp": null,
-            "min_bz_nt": null,
-            "n_wind": 0,
-            "n_kp": 0,
-            "n_bz": 0
+            "max_wind_kms": 1082.46,
+            "max_kp": 1.0,
+            "min_bz_nt": -2.94,
+            "n_wind": 665,
+            "n_kp": 2,
+            "n_bz": 363
           },
           "24": {
-            "max_wind_kms": null,
-            "max_kp": null,
-            "min_bz_nt": null,
-            "n_wind": 0,
-            "n_kp": 0,
-            "n_bz": 0
+            "max_wind_kms": 1082.46,
+            "max_kp": 2.0,
+            "min_bz_nt": -2.94,
+            "n_wind": 884,
+            "n_kp": 8,
+            "n_bz": 472
           },
           "72": {
-            "max_wind_kms": 466.25,
+            "max_wind_kms": 1082.46,
             "max_kp": 3.0,
             "min_bz_nt": -6.5,
-            "n_wind": 4547,
-            "n_kp": 12,
-            "n_bz": 2358
+            "n_wind": 5431,
+            "n_kp": 24,
+            "n_bz": 2830
           }
         },
         "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
@@ -91,7 +159,7 @@
           "max_kp": 3.0,
           "min_bz_nt": -7.56,
           "n_wind": 6211,
-          "n_kp": 18,
+          "n_kp": 24,
           "n_bz": 3237
         },
         "flags": {
@@ -105,17 +173,17 @@
       "space_weather_windows": {
         "covered": true,
         "at_event": {
-          "kp": null,
+          "kp": 2.0,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": null,
-            "max_kp": null,
+            "max_kp": 1.67,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 0,
+            "n_kp": 2,
             "n_bz": 0
           },
           "24": {
@@ -123,7 +191,7 @@
             "max_kp": 3.0,
             "min_bz_nt": -5.81,
             "n_wind": 908,
-            "n_kp": 2,
+            "n_kp": 8,
             "n_bz": 457
           },
           "72": {
@@ -131,7 +199,7 @@
             "max_kp": 3.0,
             "min_bz_nt": -7.56,
             "n_wind": 6211,
-            "n_kp": 18,
+            "n_kp": 24,
             "n_bz": 3237
           }
         },
@@ -159,7 +227,7 @@
           "max_kp": 3.0,
           "min_bz_nt": -7.56,
           "n_wind": 6240,
-          "n_kp": 18,
+          "n_kp": 24,
           "n_bz": 3267
         },
         "flags": {
@@ -173,17 +241,17 @@
       "space_weather_windows": {
         "covered": true,
         "at_event": {
-          "kp": null,
+          "kp": 1.67,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": null,
-            "max_kp": null,
+            "max_kp": 1.67,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 0,
+            "n_kp": 2,
             "n_bz": 0
           },
           "24": {
@@ -191,7 +259,7 @@
             "max_kp": 3.0,
             "min_bz_nt": -5.81,
             "n_wind": 964,
-            "n_kp": 2,
+            "n_kp": 8,
             "n_bz": 485
           },
           "72": {
@@ -199,7 +267,7 @@
             "max_kp": 3.0,
             "min_bz_nt": -7.56,
             "n_wind": 6240,
-            "n_kp": 18,
+            "n_kp": 24,
             "n_bz": 3267
           }
         },
@@ -4914,15 +4982,15 @@
       "source": "NOAA OSPO satellite messages",
       "causal_attribution": "NOT ESTABLISHED",
       "space_weather_72h_before": {
-        "covered": true,
+        "covered": false,
         "metrics": {
           "window_start": "2026-06-21T19:14:00Z",
           "window_end": "2026-06-24T19:14:00Z",
           "max_wind_kms": null,
-          "max_kp": 3.67,
+          "max_kp": null,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 6,
+          "n_kp": 0,
           "n_bz": 0
         },
         "flags": {
@@ -4930,39 +4998,39 @@
           "kp_ge_5": false,
           "bz_le_minus5": false
         },
-        "association_score_0_100": 9.7,
+        "association_score_0_100": 0.0,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
-        "covered": true,
+        "covered": false,
         "at_event": {
-          "kp": 3.67,
+          "kp": null,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": null,
-            "max_kp": 3.67,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 2,
+            "n_kp": 0,
             "n_bz": 0
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 3.67,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 3.67,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           }
         },
@@ -11955,6 +12023,27 @@
     {
       "issued_at": null,
       "title": "Product Anomaly/Outage: GOES-19 SUVI, EXIS & CCOR-1 Issued: December",
+      "satellites": [
+        "GOES-19"
+      ],
+      "scope": "instrument/product",
+      "nature": "anomaly/outage",
+      "issue_category": "INSTRUMENT",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      },
+      "space_weather_windows": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      }
+    },
+    {
+      "issued_at": null,
+      "title": "Product Anomaly/Outage:Update#1 GOES-19 SUVI, EXIS & CCOR-1 Issued:",
       "satellites": [
         "GOES-19"
       ],
