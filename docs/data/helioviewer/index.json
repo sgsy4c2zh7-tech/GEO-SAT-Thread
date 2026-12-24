@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T10:38:28.809829+00:00",
+  "updated_at": "2026-12-24T10:47:02.919731+00:00",
   "source": "Local docs/data/donki + Helioviewer API takeScreenshot",
   "description": "Earth-directed DONKI-linked solar image windows only. CACTus images are disabled. Window is t0 ± 2 hours, 15-minute cadence. Retention is 7 days.",
   "mode": "earth_directed_donki_event_windows_only",
   "scan_days_this_run": 1,
   "retention_days": 7,
-  "retention_since": "2026-12-16T10:38:28.809829+00:00",
+  "retention_since": "2026-12-17T10:47:02.919731+00:00",
   "window_minutes": 120,
   "step_minutes": 15,
   "max_events_per_run": 80,
@@ -40,6 +40,10 @@
     "donki_dir": "docs/data/donki",
     "donki_files_loaded": [
       "latest.json",
+      "2026-12-24T0900Z.json",
+      "2026-12-24T0100Z.json",
+      "2026-12-23T2000Z.json",
+      "2026-12-23T1300Z.json",
       "2026-12-23T0500Z.json",
       "2026-12-22T2200Z.json",
       "2026-12-22T1600Z.json",
@@ -70,14 +74,12 @@
       "2026-12-13T2100Z.json",
       "2026-12-12T1400Z.json",
       "2026-12-11T2300Z.json",
-      "2026-12-11T0500Z.json",
-      "2026-12-10T0900Z.json",
-      "2026-12-09T2000Z.json"
+      "2026-12-11T0500Z.json"
     ],
     "earth_directed_donki_events_this_run": 0,
     "skipped": {
-      "miss": 1571,
-      "no_geometry": 379,
+      "miss": 1633,
+      "no_geometry": 430,
       "old": 0,
       "other": 0
     },
@@ -85,46 +87,19 @@
   },
   "event_count": 1,
   "events_found_this_run": 0,
-  "image_count": 34,
+  "image_count": 30,
   "images_added_or_checked_this_run": 0,
   "by_kind": {
-    "AIA193": 17,
-    "LASCO_C2": 17
+    "AIA193": 15,
+    "LASCO_C2": 15
   },
-  "deleted_images": [],
+  "deleted_images": [
+    "lasco_c2_20261217_1045.png",
+    "lasco_c2_20261217_1030.png",
+    "aia193_20261217_1030.png",
+    "aia193_20261217_1045.png"
+  ],
   "items": [
-    {
-      "time": "2026-12-17T10:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1030.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1030.png",
-      "size_bytes": 1013405
-    },
-    {
-      "time": "2026-12-17T10:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1030.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1030.png",
-      "size_bytes": 748510
-    },
-    {
-      "time": "2026-12-17T10:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1045.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1045.png",
-      "size_bytes": 1012287
-    },
-    {
-      "time": "2026-12-17T10:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1045.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1045.png",
-      "size_bytes": 748510
-    },
     {
       "time": "2026-12-17T11:00:00+00:00",
       "kind": "AIA193",
@@ -367,38 +342,6 @@
     }
   ],
   "images": [
-    {
-      "time": "2026-12-17T10:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1030.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1030.png",
-      "size_bytes": 1013405
-    },
-    {
-      "time": "2026-12-17T10:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1030.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1030.png",
-      "size_bytes": 748510
-    },
-    {
-      "time": "2026-12-17T10:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1045.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1045.png",
-      "size_bytes": 1012287
-    },
-    {
-      "time": "2026-12-17T10:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1045.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1045.png",
-      "size_bytes": 748510
-    },
     {
       "time": "2026-12-17T11:00:00+00:00",
       "kind": "AIA193",
