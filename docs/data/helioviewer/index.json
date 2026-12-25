@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T10:47:02.919731+00:00",
+  "updated_at": "2026-12-25T10:56:03.628277+00:00",
   "source": "Local docs/data/donki + Helioviewer API takeScreenshot",
   "description": "Earth-directed DONKI-linked solar image windows only. CACTus images are disabled. Window is t0 ± 2 hours, 15-minute cadence. Retention is 7 days.",
   "mode": "earth_directed_donki_event_windows_only",
   "scan_days_this_run": 1,
   "retention_days": 7,
-  "retention_since": "2026-12-17T10:47:02.919731+00:00",
+  "retention_since": "2026-12-18T10:56:03.628277+00:00",
   "window_minutes": 120,
   "step_minutes": 15,
   "max_events_per_run": 80,
@@ -40,6 +40,9 @@
     "donki_dir": "docs/data/donki",
     "donki_files_loaded": [
       "latest.json",
+      "2026-12-25T1000Z.json",
+      "2026-12-25T0100Z.json",
+      "2026-12-24T1800Z.json",
       "2026-12-24T0900Z.json",
       "2026-12-24T0100Z.json",
       "2026-12-23T2000Z.json",
@@ -73,543 +76,57 @@
       "2026-12-14T1300Z.json",
       "2026-12-13T2100Z.json",
       "2026-12-12T1400Z.json",
-      "2026-12-11T2300Z.json",
-      "2026-12-11T0500Z.json"
+      "2026-12-11T2300Z.json"
     ],
     "earth_directed_donki_events_this_run": 0,
     "skipped": {
-      "miss": 1633,
-      "no_geometry": 430,
+      "miss": 1779,
+      "no_geometry": 498,
       "old": 0,
       "other": 0
     },
     "cactus_events_this_run": 0
   },
-  "event_count": 1,
+  "event_count": 0,
   "events_found_this_run": 0,
-  "image_count": 30,
+  "image_count": 0,
   "images_added_or_checked_this_run": 0,
-  "by_kind": {
-    "AIA193": 15,
-    "LASCO_C2": 15
-  },
+  "by_kind": {},
   "deleted_images": [
-    "lasco_c2_20261217_1045.png",
-    "lasco_c2_20261217_1030.png",
-    "aia193_20261217_1030.png",
-    "aia193_20261217_1045.png"
+    "aia193_20261217_1315.png",
+    "aia193_20261217_1415.png",
+    "aia193_20261217_1430.png",
+    "lasco_c2_20261217_1115.png",
+    "lasco_c2_20261217_1415.png",
+    "aia193_20261217_1200.png",
+    "aia193_20261217_1400.png",
+    "lasco_c2_20261217_1315.png",
+    "aia193_20261217_1330.png",
+    "aia193_20261217_1230.png",
+    "aia193_20261217_1100.png",
+    "lasco_c2_20261217_1215.png",
+    "lasco_c2_20261217_1345.png",
+    "aia193_20261217_1300.png",
+    "aia193_20261217_1115.png",
+    "lasco_c2_20261217_1230.png",
+    "lasco_c2_20261217_1330.png",
+    "lasco_c2_20261217_1430.png",
+    "aia193_20261217_1215.png",
+    "lasco_c2_20261217_1245.png",
+    "lasco_c2_20261217_1100.png",
+    "lasco_c2_20261217_1400.png",
+    "aia193_20261217_1245.png",
+    "aia193_20261217_1130.png",
+    "lasco_c2_20261217_1145.png",
+    "lasco_c2_20261217_1300.png",
+    "lasco_c2_20261217_1130.png",
+    "lasco_c2_20261217_1200.png",
+    "aia193_20261217_1345.png",
+    "aia193_20261217_1145.png"
   ],
-  "items": [
-    {
-      "time": "2026-12-17T11:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1100.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1100.png",
-      "size_bytes": 1013439
-    },
-    {
-      "time": "2026-12-17T11:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1100.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1100.png",
-      "size_bytes": 748634
-    },
-    {
-      "time": "2026-12-17T11:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1115.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1115.png",
-      "size_bytes": 1013336
-    },
-    {
-      "time": "2026-12-17T11:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1115.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1115.png",
-      "size_bytes": 748634
-    },
-    {
-      "time": "2026-12-17T11:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1130.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1130.png",
-      "size_bytes": 1009510
-    },
-    {
-      "time": "2026-12-17T11:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1130.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1130.png",
-      "size_bytes": 747887
-    },
-    {
-      "time": "2026-12-17T11:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1145.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1145.png",
-      "size_bytes": 1009836
-    },
-    {
-      "time": "2026-12-17T11:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1145.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1145.png",
-      "size_bytes": 746805
-    },
-    {
-      "time": "2026-12-17T12:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1200.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1200.png",
-      "size_bytes": 1011487
-    },
-    {
-      "time": "2026-12-17T12:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1200.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1200.png",
-      "size_bytes": 742583
-    },
-    {
-      "time": "2026-12-17T12:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1215.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1215.png",
-      "size_bytes": 1010458
-    },
-    {
-      "time": "2026-12-17T12:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1215.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1215.png",
-      "size_bytes": 743462
-    },
-    {
-      "time": "2026-12-17T12:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1230.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1230.png",
-      "size_bytes": 1009286
-    },
-    {
-      "time": "2026-12-17T12:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1230.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1230.png",
-      "size_bytes": 747173
-    },
-    {
-      "time": "2026-12-17T12:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1245.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1245.png",
-      "size_bytes": 1008552
-    },
-    {
-      "time": "2026-12-17T12:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1245.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1245.png",
-      "size_bytes": 747241
-    },
-    {
-      "time": "2026-12-17T13:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1300.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1300.png",
-      "size_bytes": 1010298
-    },
-    {
-      "time": "2026-12-17T13:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1300.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1300.png",
-      "size_bytes": 747241
-    },
-    {
-      "time": "2026-12-17T13:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1315.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1315.png",
-      "size_bytes": 1011265
-    },
-    {
-      "time": "2026-12-17T13:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1315.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1315.png",
-      "size_bytes": 748416
-    },
-    {
-      "time": "2026-12-17T13:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1330.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1330.png",
-      "size_bytes": 1011299
-    },
-    {
-      "time": "2026-12-17T13:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1330.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1330.png",
-      "size_bytes": 748416
-    },
-    {
-      "time": "2026-12-17T13:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1345.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1345.png",
-      "size_bytes": 1011116
-    },
-    {
-      "time": "2026-12-17T13:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1345.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1345.png",
-      "size_bytes": 746586
-    },
-    {
-      "time": "2026-12-17T14:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1400.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1400.png",
-      "size_bytes": 1010695
-    },
-    {
-      "time": "2026-12-17T14:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1400.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1400.png",
-      "size_bytes": 747561
-    },
-    {
-      "time": "2026-12-17T14:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1415.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1415.png",
-      "size_bytes": 1012511
-    },
-    {
-      "time": "2026-12-17T14:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1415.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1415.png",
-      "size_bytes": 747582
-    },
-    {
-      "time": "2026-12-17T14:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1430.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1430.png",
-      "size_bytes": 1013317
-    },
-    {
-      "time": "2026-12-17T14:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1430.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1430.png",
-      "size_bytes": 747728
-    }
-  ],
-  "images": [
-    {
-      "time": "2026-12-17T11:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1100.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1100.png",
-      "size_bytes": 1013439
-    },
-    {
-      "time": "2026-12-17T11:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1100.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1100.png",
-      "size_bytes": 748634
-    },
-    {
-      "time": "2026-12-17T11:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1115.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1115.png",
-      "size_bytes": 1013336
-    },
-    {
-      "time": "2026-12-17T11:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1115.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1115.png",
-      "size_bytes": 748634
-    },
-    {
-      "time": "2026-12-17T11:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1130.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1130.png",
-      "size_bytes": 1009510
-    },
-    {
-      "time": "2026-12-17T11:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1130.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1130.png",
-      "size_bytes": 747887
-    },
-    {
-      "time": "2026-12-17T11:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1145.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1145.png",
-      "size_bytes": 1009836
-    },
-    {
-      "time": "2026-12-17T11:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1145.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1145.png",
-      "size_bytes": 746805
-    },
-    {
-      "time": "2026-12-17T12:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1200.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1200.png",
-      "size_bytes": 1011487
-    },
-    {
-      "time": "2026-12-17T12:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1200.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1200.png",
-      "size_bytes": 742583
-    },
-    {
-      "time": "2026-12-17T12:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1215.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1215.png",
-      "size_bytes": 1010458
-    },
-    {
-      "time": "2026-12-17T12:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1215.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1215.png",
-      "size_bytes": 743462
-    },
-    {
-      "time": "2026-12-17T12:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1230.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1230.png",
-      "size_bytes": 1009286
-    },
-    {
-      "time": "2026-12-17T12:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1230.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1230.png",
-      "size_bytes": 747173
-    },
-    {
-      "time": "2026-12-17T12:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1245.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1245.png",
-      "size_bytes": 1008552
-    },
-    {
-      "time": "2026-12-17T12:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1245.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1245.png",
-      "size_bytes": 747241
-    },
-    {
-      "time": "2026-12-17T13:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1300.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1300.png",
-      "size_bytes": 1010298
-    },
-    {
-      "time": "2026-12-17T13:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1300.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1300.png",
-      "size_bytes": 747241
-    },
-    {
-      "time": "2026-12-17T13:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1315.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1315.png",
-      "size_bytes": 1011265
-    },
-    {
-      "time": "2026-12-17T13:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1315.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1315.png",
-      "size_bytes": 748416
-    },
-    {
-      "time": "2026-12-17T13:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1330.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1330.png",
-      "size_bytes": 1011299
-    },
-    {
-      "time": "2026-12-17T13:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1330.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1330.png",
-      "size_bytes": 748416
-    },
-    {
-      "time": "2026-12-17T13:45:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1345.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1345.png",
-      "size_bytes": 1011116
-    },
-    {
-      "time": "2026-12-17T13:45:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1345.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1345.png",
-      "size_bytes": 746586
-    },
-    {
-      "time": "2026-12-17T14:00:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1400.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1400.png",
-      "size_bytes": 1010695
-    },
-    {
-      "time": "2026-12-17T14:00:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1400.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1400.png",
-      "size_bytes": 747561
-    },
-    {
-      "time": "2026-12-17T14:15:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1415.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1415.png",
-      "size_bytes": 1012511
-    },
-    {
-      "time": "2026-12-17T14:15:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1415.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1415.png",
-      "size_bytes": 747582
-    },
-    {
-      "time": "2026-12-17T14:30:00+00:00",
-      "kind": "AIA193",
-      "label": "SDO/AIA 193",
-      "file": "aia193_20261217_1430.png",
-      "path": "./data/helioviewer/images/aia193_20261217_1430.png",
-      "size_bytes": 1013317
-    },
-    {
-      "time": "2026-12-17T14:30:00+00:00",
-      "kind": "LASCO_C2",
-      "label": "SOHO/LASCO C2",
-      "file": "lasco_c2_20261217_1430.png",
-      "path": "./data/helioviewer/images/lasco_c2_20261217_1430.png",
-      "size_bytes": 747728
-    }
-  ],
-  "events": [
-    {
-      "id": "2026-12-17T02:53:00-CME-001",
-      "source": "DONKI_CMEAnalysis",
-      "t0": "2026-12-17T12:30:00+00:00",
-      "raw_time": "2026-12-17T12:30:00+00:00",
-      "window_start": "2026-12-17T10:30:00+00:00",
-      "window_end": "2026-12-17T14:30:00+00:00",
-      "image_count": 34,
-      "aia193_count": 17,
-      "lasco_c2_count": 17,
-      "meta": {
-        "speed": 390.0,
-        "latitude": 9.0,
-        "longitude": -4.0,
-        "raw_longitude": -4.0,
-        "halfAngle": 30.0,
-        "impact": "CORE-HIT",
-        "earth_candidate": true,
-        "sep": 9.842,
-        "ratio": 0.328,
-        "reason": "CORE-HIT: sep=9.8, half=30.0, ratio=0.33",
-        "data_file": "latest.json"
-      },
-      "last_seen_at": "2026-12-18T09:55:53.892135+00:00"
-    }
-  ],
+  "items": [],
+  "images": [],
+  "events": [],
   "errors_count": 0,
   "errors_sample": []
 }
