@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T12:53:50.167147+00:00",
-  "stamp": "2026-12-27T1200Z",
+  "generated_at": "2026-12-27T19:30:14.685584+00:00",
+  "stamp": "2026-12-27T1900Z",
   "source": "NASA DONKI",
   "startDate": "2026-12-13",
   "endDate": "2026-12-27",
@@ -9,12 +9,12 @@
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 104,
+  "total_count": 107,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CMEAnalysis?startDate=2026-12-13&endDate=2026-12-27&api_key=NASA_API_KEY",
-      "count": 40,
+      "count": 41,
       "data": [
         {
           "catalog": "M2M_CATALOG",
@@ -975,6 +975,30 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50221/-1",
           "submissionTime": "2026-12-27T01:27Z",
           "versionId": 1
+        },
+        {
+          "catalog": "M2M_CATALOG",
+          "isMostAccurate": true,
+          "time21_5": "2026-12-27T23:25Z",
+          "latitude": 40.0,
+          "longitude": 90.0,
+          "halfAngle": 10.0,
+          "speed": 396.0,
+          "type": "S",
+          "associatedCMEID": "2026-12-27T14:48:00-CME-001",
+          "associatedCMEstartTime": "2026-12-27T14:48Z",
+          "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50228/-1",
+          "featureCode": "LE",
+          "dataLevel": "0",
+          "measurementTechnique": "SWPC_CAT",
+          "imageType": "running difference",
+          "tilt": null,
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 6.1,
+          "note": "Measurement based on the approximate source longitude. Due to a data gap in STEREO A COR2 imagery, a triangulated measurement was not available for this event. The measured parameters may vary slightly as a result.",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50229/-1",
+          "submissionTime": "2026-12-27T18:26Z",
+          "versionId": 1
         }
       ],
       "error": null
@@ -982,7 +1006,7 @@
     "cme": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-12-13&endDate=2026-12-27&api_key=NASA_API_KEY",
-      "count": 64,
+      "count": 66,
       "data": [
         {
           "activityID": "2026-12-13T12:00:00-CME-001",
@@ -6876,6 +6900,109 @@
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50222/-1",
           "submissionTime": "2026-12-27T01:52Z",
+          "versionId": 1
+        },
+        {
+          "activityID": "2026-12-27T08:12:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-27T08:12Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "This CME is visible to the northeast in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. This event is not seen in STEREO A COR2 imagery due to a data gap starting at 2026-12-22T13:23Z. The source is likely far-sided as there are no source signatures on the Earth-facing disk around the time of this event.",
+          "morphologyKeywords": [],
+          "sourceSignatureKeywords": [],
+          "generalNoteKeywords": [
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-27T16:50Z",
+              "latitude": 64.0,
+              "longitude": null,
+              "halfAngle": 10.0,
+              "speed": 405.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "A plane-of-sky measurement was made using a longitude of -90 degrees due to the far-sided and therefore unknown source location.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 7.0,
+              "tilt": null,
+              "submissionTime": "2026-12-27T13:53Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50227/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50226/-1",
+          "submissionTime": "2026-12-27T13:51Z",
+          "versionId": 1
+        },
+        {
+          "activityID": "2026-12-27T14:48:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-27T14:48Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "N40W90",
+          "activeRegionNum": null,
+          "note": "This CME is visible to the northwest in SOHO LASCO C2/C3 and GOES CCOR-1 imagery. This event is not seen in STEREO A COR2 imagery due to a data gap starting at 2026-12-22T13:23Z. The source is likely related to a filament eruption which begins to lift off near the northwest limb starting around 2026-12-27T14:00Z as seen in SDO AIA 131/171/193/304 and GOES SUVI 131/171/195/284/304 imagery. An opening of field lines is visible over the northwest limb at this time in SDO AIA 171/193 and GOES SUVI 171/195/284 imagery.",
+          "morphologyKeywords": [],
+          "sourceSignatureKeywords": [
+            "Filament eruption",
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-27T23:25Z",
+              "latitude": 40.0,
+              "longitude": 90.0,
+              "halfAngle": 10.0,
+              "speed": 396.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "SWPC_CAT",
+              "note": "Measurement based on the approximate source longitude. Due to a data gap in STEREO A COR2 imagery, a triangulated measurement was not available for this event. The measured parameters may vary slightly as a result.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 6.1,
+              "tilt": null,
+              "submissionTime": "2026-12-27T18:26Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50229/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50228/-1",
+          "submissionTime": "2026-12-27T18:23Z",
           "versionId": 1
         }
       ],
