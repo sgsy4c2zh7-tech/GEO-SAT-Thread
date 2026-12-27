@@ -1,7 +1,75 @@
 {
   "schema_version": "SWIFT-GEO-SAT-EVENT-LEDGER-v0.4",
-  "updated_at": "2026-12-27T06:53:53.511361Z",
+  "updated_at": "2026-12-27T14:28:37.745079Z",
   "events": [
+    {
+      "issued_at": "2026-12-27T12:00:00Z",
+      "title": "Product Anomaly/Outage: Correction: GOES-18, 19 - All L1 GLM FED products -Issued: Dec 27, 2026 1200Z",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-24T12:00:00Z",
+          "window_end": "2026-12-27T12:00:00Z",
+          "max_wind_kms": 731.93,
+          "max_kp": 5.67,
+          "min_bz_nt": -9.73,
+          "n_wind": 1062,
+          "n_kp": 4,
+          "n_bz": 808
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": true,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 78.5,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": null,
+          "bz_nt": null,
+          "wind_kms": null
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": null,
+            "max_kp": null,
+            "min_bz_nt": null,
+            "n_wind": 0,
+            "n_kp": 0,
+            "n_bz": 0
+          },
+          "24": {
+            "max_wind_kms": null,
+            "max_kp": null,
+            "min_bz_nt": null,
+            "n_wind": 0,
+            "n_kp": 0,
+            "n_bz": 0
+          },
+          "72": {
+            "max_wind_kms": 731.93,
+            "max_kp": 5.67,
+            "min_bz_nt": -9.73,
+            "n_wind": 1062,
+            "n_kp": 4,
+            "n_bz": 808
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
     {
       "issued_at": "2026-12-24T10:52:00Z",
       "title": "Product Outage/Anomaly: GOES-18 Atmospheric Radiation Outage Issued: December 24, 2026 1052Z",
@@ -12133,6 +12201,27 @@
     {
       "issued_at": null,
       "title": "Product Outage/Anomaly: GOES-18 Atmospheric Radiation Outage Issued:",
+      "satellites": [
+        "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      },
+      "space_weather_windows": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      }
+    },
+    {
+      "issued_at": null,
+      "title": "Product Anomaly/Outage: Correction: GOES-18, 19 - All L1 GLM FED",
       "satellites": [
         "GOES-18"
       ],
