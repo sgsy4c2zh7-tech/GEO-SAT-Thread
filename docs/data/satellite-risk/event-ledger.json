@@ -1,7 +1,75 @@
 {
   "schema_version": "SWIFT-GEO-SAT-EVENT-LEDGER-v0.4",
-  "updated_at": "2026-12-28T12:44:23.816726Z",
+  "updated_at": "2026-12-28T23:34:44.939606Z",
   "events": [
+    {
+      "issued_at": "2026-12-28T22:26:00Z",
+      "title": "Product Outage/Anomaly: Update #1: GOES-19 Downward Shortwave Radiation Full Disk Outage- Issued December 28, 2026 2226Z",
+      "satellites": [
+        "GOES-19"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-25T22:26:00Z",
+          "window_end": "2026-12-28T22:26:00Z",
+          "max_wind_kms": 782.51,
+          "max_kp": 2.33,
+          "min_bz_nt": -5.12,
+          "n_wind": 2689,
+          "n_kp": 16,
+          "n_bz": 1445
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 42.8,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": null,
+          "bz_nt": null,
+          "wind_kms": null
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": null,
+            "max_kp": null,
+            "min_bz_nt": null,
+            "n_wind": 0,
+            "n_kp": 0,
+            "n_bz": 0
+          },
+          "24": {
+            "max_wind_kms": 782.51,
+            "max_kp": null,
+            "min_bz_nt": -3.14,
+            "n_wind": 335,
+            "n_kp": 0,
+            "n_bz": 170
+          },
+          "72": {
+            "max_wind_kms": 782.51,
+            "max_kp": 2.33,
+            "min_bz_nt": -5.12,
+            "n_wind": 2689,
+            "n_kp": 16,
+            "n_bz": 1445
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
     {
       "issued_at": "2026-12-28T05:47:00Z",
       "title": "Product Anomaly/Outage: GOES-18 PAR FD Outage -Issued: Dec 28, 2026 0547Z",
@@ -12292,6 +12360,27 @@
       "title": "Product Anomaly/Outage: Correction: GOES-18, 19 - All L1 GLM FED",
       "satellites": [
         "GOES-18"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      },
+      "space_weather_windows": {
+        "covered": false,
+        "reason": "event timestamp unavailable"
+      }
+    },
+    {
+      "issued_at": null,
+      "title": "Product Outage/Anomaly: Update #1: GOES-19 Downward Shortwave",
+      "satellites": [
+        "GOES-19"
       ],
       "scope": "product/data",
       "nature": "anomaly/outage",
