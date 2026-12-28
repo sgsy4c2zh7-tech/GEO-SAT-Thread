@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T11:00:29.687355+00:00",
-  "stamp": "2026-12-28T1100Z",
+  "generated_at": "2026-12-28T22:11:19.063972+00:00",
+  "stamp": "2026-12-28T2200Z",
   "source": "NASA DONKI",
   "startDate": "2026-12-14",
   "endDate": "2026-12-28",
@@ -9,12 +9,12 @@
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 103,
+  "total_count": 109,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CMEAnalysis?startDate=2026-12-14&endDate=2026-12-28&api_key=NASA_API_KEY",
-      "count": 39,
+      "count": 40,
       "data": [
         {
           "catalog": "M2M_CATALOG",
@@ -629,16 +629,16 @@
           "associatedCMEstartTime": "2026-12-24T09:00Z",
           "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50168/-1",
           "featureCode": "LE",
-          "dataLevel": "0",
-          "measurementTechnique": "null",
+          "dataLevel": "1",
+          "measurementTechnique": "SWPC_CAT",
           "imageType": "running difference",
           "tilt": null,
           "minorHalfWidth": null,
           "speedMeasuredAtHeight": 7.2,
           "note": "Measurement based on approximate source longitude and best fit in SOHO LASCO C2/C3 and GOES CCOR-1.",
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50169/-1",
-          "submissionTime": "2026-12-24T16:48Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T18:19Z",
+          "versionId": 2
         },
         {
           "catalog": "M2M_CATALOG",
@@ -951,6 +951,30 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50229/-1",
           "submissionTime": "2026-12-27T18:26Z",
           "versionId": 1
+        },
+        {
+          "catalog": "M2M_CATALOG",
+          "isMostAccurate": true,
+          "time21_5": "2026-12-28T11:41Z",
+          "latitude": 27.0,
+          "longitude": -75.0,
+          "halfAngle": 11.0,
+          "speed": 346.0,
+          "type": "S",
+          "associatedCMEID": "2026-12-28T01:26:00-CME-001",
+          "associatedCMEstartTime": "2026-12-28T01:26Z",
+          "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50236/-1",
+          "featureCode": "LE",
+          "dataLevel": "0",
+          "measurementTechnique": "SWPC_CAT",
+          "imageType": "running difference",
+          "tilt": null,
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 5.2,
+          "note": "SOHO LASCO C2 only 3D analyis using the approximate observed source location around E75, as such parameters may vary slightly.",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50237/-1",
+          "submissionTime": "2026-12-28T17:22Z",
+          "versionId": 1
         }
       ],
       "error": null
@@ -958,7 +982,7 @@
     "cme": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-12-14&endDate=2026-12-28&api_key=NASA_API_KEY",
-      "count": 64,
+      "count": 69,
       "data": [
         {
           "activityID": "2026-12-14T02:12:00-CME-001",
@@ -980,7 +1004,7 @@
           ],
           "sourceLocation": "",
           "activeRegionNum": null,
-          "note": "CME observed to the NW in SOHO LASCO C2/C3 and largely blocked by C3 pylon,  GOES CCOR-1, and STEREO A COR2. The source is observed as field line movement and a rising loop, brightening, and some filament ejecta on the W limb in SDO AIA 171/193/304 and GOES SUVI 171/195/284/304, followed by post-eruptive brightening in SDO AIA 131. A data gap in STEREO A EUVI 195/304 from approx. 2026-12-13T21:15Z to 2026-12-14T03:25Z just missed the eruption, but dimming and field line brightening can be seen around approx. N05W110 after the gap. A significant, large coronal hole to the SW of this region may be responsible for larger deflection to the N from the eruptive source.",
+          "note": "This CME is observed to the NW in SOHO LASCO C2/C3. The CME is largely blocked by the pylon in SOHO LASCO C3. The CME is also visible in  GOES CCOR-1 and STEREO A COR2. The source is observed as field line movement and a rising loop, brightening, and some filament ejecta on the W limb in SDO AIA 171/193/304 and GOES SUVI 171/195/284/304, followed by post-eruptive brightening in SDO AIA 131. A data gap in STEREO A EUVI 195/304 from approx. 2026-12-13T21:15Z to 2026-12-14T03:25Z just missed the eruption, but dimming and field line brightening can be seen around approx. N05W110 after the gap. A significant, large coronal hole to the SW of this region may be responsible for larger deflection to the N from the eruptive source.",
           "morphologyKeywords": [
             "Flux Rope"
           ],
@@ -1068,8 +1092,8 @@
           "linkedEvents": null,
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50018/-1",
-          "submissionTime": "2026-12-14T14:32Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T15:37Z",
+          "versionId": 2
         },
         {
           "activityID": "2026-12-14T06:24:00-CME-001",
@@ -1091,7 +1115,7 @@
           ],
           "sourceLocation": "",
           "activeRegionNum": null,
-          "note": "Faint CME observed to the SE in SOHO LASCO C2/C3, GOES CCOR-1, and STEREO A COR2. The source is not too clear, but may be in the SE disk approx. S20E70 starting as early as 2026-12-14T00:00Z in SDO AIA 193, as a slow closing of a dim region on the disk; or faint bright spots nearby this area without a clear start time.",
+          "note": "Faint CME observed to the SE in SOHO LASCO C2/C3, GOES CCOR-1, and STEREO A COR2. The source is not too clear, but may be in the SE disk approx. S20E70 starting as early as 2026-12-14T00:00Z in SDO AIA 193, as a slow region of dimming on the disk; or faint bright spots nearby this area without a clear start time.",
           "morphologyKeywords": [
             "Other"
           ],
@@ -1170,8 +1194,8 @@
           "linkedEvents": null,
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50025/-1",
-          "submissionTime": "2026-12-14T20:00Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T15:38Z",
+          "versionId": 2
         },
         {
           "activityID": "2026-12-14T07:00:00-CME-001",
@@ -1193,7 +1217,7 @@
           ],
           "sourceLocation": "",
           "activeRegionNum": null,
-          "note": "CME observed to the NW in SOHO LASCO C2/C3 and largely blocked by C3 pylon, faintly in GOES CCOR-1, and in STEREO A COR2. The source is not too distinct, and may be outflow related to prior CME: 2026-12-14T02:12Z, only potentially observed as broad/slow field line movements over the NW limb observed in SDO AIA 171 starting around 2026-12-14T04:39Z and lasting several hours, and/or weak brightening/motion ~N05W110-W120 in STEREO A EUVI 195 starting around 2026-12-14T07:25Z if correlated (which could also be the source for CME 2026-12-14T09:12Z). A significant, large coronal hole to the SW of this region may be responsible for larger deflection to the N from the eruptive source.",
+          "note": "CME observed to the NW in SOHO LASCO C2/C3, although largely obscured by the SOHO LASCO C3 pylon. The CME is also seen faintly to the NW in GOES CCOR-1 and in STEREO A COR2. The source is not too distinct, and may be outflow related to prior CME: 2026-12-14T02:12Z, only potentially observed as broad/slow field line movements over the NW limb observed in SDO AIA 171 starting around 2026-12-14T04:39Z and lasting several hours. Another candidate source may be weak brightening/motion ~N05W110-W120 in STEREO A EUVI 195 starting around 2026-12-14T07:25Z if correlated (which could also be the source for CME 2026-12-14T09:12Z). A significant, large coronal hole to the SW of this region may be responsible for larger deflection to the N from the eruptive source.",
           "morphologyKeywords": [
             "Other"
           ],
@@ -1276,8 +1300,8 @@
           "linkedEvents": null,
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50016/-1",
-          "submissionTime": "2026-12-14T13:41Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T15:40Z",
+          "versionId": 2
         },
         {
           "activityID": "2026-12-14T09:12:00-CME-001",
@@ -1299,7 +1323,7 @@
           ],
           "sourceLocation": "",
           "activeRegionNum": null,
-          "note": "Faint CME observed to the NW in SOHO LASCO C2/C3 and largely blocked by C3 pylon, faintly in GOES CCOR-1, and in STEREO A COR2. The source is not too distinct, and could be narrow field line movement/brightening over the NW limb in SDO AIA 171 starting around 2026-12-14T07:39Z, and/or weak brightening/motion ~N05W110-W120 in STEREO A EUVI 195 starting around 2026-12-14T07:25Z if correlated (which could also be brightening following CME 2026-12-14T07:00Z). A significant, large coronal hole to the SW of this region may be responsible for larger deflection to the N from the eruptive source.",
+          "note": "Faint CME observed to the NW in SOHO LASCO C2/C3. although largely obscured by the SOHO LASCO/C3 pylon. The CME is also seen faintly in GOES CCOR-1 and STEREO A COR2. The source is not too distinct, and could be narrow field line movement/brightening over the NW limb in SDO AIA 171 starting around 2026-12-14T07:39Z, and/or weak brightening/motion ~N05W110-W120 in STEREO A EUVI 195 starting around 2026-12-14T07:25Z if correlated (which could also be brightening following CME 2026-12-14T07:00Z). A significant, large coronal hole to the SW of this region may be responsible for larger deflection to the N from the eruptive source.",
           "morphologyKeywords": [
             "Other"
           ],
@@ -1389,8 +1413,8 @@
             }
           ],
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50014/-1",
-          "submissionTime": "2026-12-14T13:36Z",
-          "versionId": 2
+          "submissionTime": "2026-12-28T15:41Z",
+          "versionId": 3
         },
         {
           "activityID": "2026-12-14T20:12:00-CME-001",
@@ -1553,7 +1577,7 @@
           ],
           "sourceLocation": "N35E70",
           "activeRegionNum": null,
-          "note": "Faint CME observed to the NE in GOES CCOR-1 only, not observed in SOHO LASCO C2/C3 and STEREO A COR2 due to respective real-time data gaps. The source is likely a slow filament eruption on the NE disk, centered around N35E70. The source is observed slowly lifting as early as 2026-12-15T07:00Z in SDO AIA 304, more eruptively snapping around 2026-12-15T12:06Z with field line movement in SDO AIA 171.",
+          "note": "Faint CME observed to the NE in GOES CCOR-1 only, not observed in SOHO LASCO C2/C3 and STEREO A COR2 due to respective real-time data gaps. The source is likely a slow filament eruption on the NE disk, centered around N35E70. The source is observed slowly lifting off as early as 2026-12-15T07:00Z in SDO AIA 304, more eruptively lifting off around 2026-12-15T12:06Z with field line movement in SDO AIA 171.",
           "morphologyKeywords": [
             "Other"
           ],
@@ -1628,8 +1652,8 @@
           "linkedEvents": null,
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50034/-1",
-          "submissionTime": "2026-12-15T18:12Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T15:42Z",
+          "versionId": 2
         },
         {
           "activityID": "2026-12-15T17:30:00-CME-001",
@@ -2325,7 +2349,7 @@
           ],
           "sourceLocation": "",
           "activeRegionNum": null,
-          "note": "CME first seen to the North in SOHO LASCO C2 beginning at 2026-12-19T13:26Z, as well as by SOHO LASCO C3 and GOE SCCOR-1 in later frames. This CME is not visible in STEREO A COR2 due to a data gap which began at 2026-12-19T12:08Z. The source of this event may be the gradual eruption/destabilization of a very large filament which stretches from approx. N60E60 to approx. N10W90. This filament appears to begin gradually erupting in stages starting at approx. 2026-12-19T11:00Z as seen in SDO AIA and GOES SUVI 304.",
+          "note": "CME first seen to the North in SOHO LASCO C2 beginning at 2026-12-19T13:26Z, as well as by SOHO LASCO C3 and GOES CCOR-1 in later frames. This CME is not visible in STEREO A COR2 due to a data gap which began at 2026-12-19T12:08Z. The source of this event may be the gradual eruption/destabilization of a very large filament which stretches from approx. N60E60 to approx. N10W90. This filament appears to begin gradually erupting in stages starting at approx. 2026-12-19T11:00Z as seen in SDO AIA and GOES SUVI 304.",
           "morphologyKeywords": [
             "Loop"
           ],
@@ -2399,8 +2423,8 @@
           "linkedEvents": null,
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50067/-1",
-          "submissionTime": "2026-12-19T17:33Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T15:58Z",
+          "versionId": 2
         },
         {
           "activityID": "2026-12-19T17:00:00-CME-001",
@@ -3331,7 +3355,7 @@
           ],
           "sourceLocation": "",
           "activeRegionNum": null,
-          "note": "Faint CME observed to the NE in SOHO LASCO C2, faintly in LASCO C3 and GOES CCOR-1, and not in STEREO A COR2. The source is filament ejecta over the NE limb in SDO AIA 304 and GOES SUVI 304 starting around 2026-12-21T03:42Z, also observed as field line movement in SDO AIA 171/193 and GOES SUVI 171/195/284 as early as 2026-12-21T03:06Z. The filament appears to largely reabsorb to the disk.",
+          "note": "Faint CME observed to the NE in SOHO LASCO C2 and faintly in LASCO C3 and GOES CCOR-1. The CME is not seen in STEREO A COR2. The source is filament ejecta over the NE limb in SDO AIA 304 and GOES SUVI 304 starting around 2026-12-21T03:42Z, also observed as field line movement in SDO AIA 171/193 and GOES SUVI 171/195/284 as early as 2026-12-21T03:06Z. The filament appears to largely reabsorb to the disk and not fully lift off.",
           "morphologyKeywords": [
             "Other"
           ],
@@ -3369,8 +3393,8 @@
           "linkedEvents": null,
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50097/-1",
-          "submissionTime": "2026-12-21T13:45Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T17:34Z",
+          "versionId": 2
         },
         {
           "activityID": "2026-12-21T16:24:00-CME-001",
@@ -4927,7 +4951,7 @@
           ],
           "sourceLocation": "S40E20",
           "activeRegionNum": null,
-          "note": "CME first seen to the SE by SOHO LASCO C2 beginning at 2026-12-24T05:24Z, as well as by SOHO LASCO C3 in later frames. This event is obscured by the pylon in GOES CCOR-1 and is not seen in STEREO A COR2 due to a data gap which began at 2026-12-22T13:23Z. The source of this event may be related to a small about of dimming seen in SDO AIA 193 beginning at approx. 2026-12-24T04:16Z located at approx. S40E20.",
+          "note": "CME first seen to the SE by SOHO LASCO C2 beginning at 2026-12-24T05:24Z, as well as by SOHO LASCO C3 in later frames. This event is obscured by the pylon in GOES CCOR-1 and is not seen in STEREO A COR2 due to a data gap which began at 2026-12-22T13:23Z. The source of this event may be related to a small region of dimming seen in SDO AIA 193 beginning at approx. 2026-12-24T04:16Z located at approx. S40E20.",
           "morphologyKeywords": [],
           "sourceSignatureKeywords": [
             "Moving/Opening field lines",
@@ -4962,8 +4986,8 @@
           "linkedEvents": null,
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50164/-1",
-          "submissionTime": "2026-12-24T16:03Z",
-          "versionId": 1
+          "submissionTime": "2026-12-28T18:18Z",
+          "versionId": 2
         },
         {
           "activityID": "2026-12-24T08:24:00-CME-001",
@@ -5058,12 +5082,12 @@
               "type": "S",
               "featureCode": "LE",
               "imageType": "running difference",
-              "measurementTechnique": "null",
+              "measurementTechnique": "SWPC_CAT",
               "note": "Measurement based on approximate source longitude and best fit in SOHO LASCO C2/C3 and GOES CCOR-1.",
               "minorHalfWidth": null,
               "speedMeasuredAtHeight": 7.2,
               "tilt": null,
-              "submissionTime": "2026-12-24T16:48Z",
+              "submissionTime": "2026-12-28T18:19Z",
               "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50169/-1",
               "enlilList": [
                 {
@@ -6570,6 +6594,62 @@
           "versionId": 1
         },
         {
+          "activityID": "2026-12-27T20:00:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-27T20:00Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "Faint CME observed to the NW in SOHO LASCO C2, and faintly in LASCO C3 and GOES CCOR-1, not in STEREO A COR2 due to a real-time data gap. The source is likely field line movement beyond the NW limb, observed in SDO AIA 171 starting as early as 2026-12-27T16:52Z with a snap around 2026-12-27T18:58Z.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-28T07:58Z",
+              "latitude": 41.0,
+              "longitude": null,
+              "halfAngle": 14.0,
+              "speed": 307.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "SOHO LASCO C2 only plane-of-sky given the uncertain far-side longitude of the observed SDO AIA 171 source.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 7.3,
+              "tilt": null,
+              "submissionTime": "2026-12-28T17:13Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50233/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50232/-1",
+          "submissionTime": "2026-12-28T17:11Z",
+          "versionId": 1
+        },
+        {
           "activityID": "2026-12-27T20:48:00-CME-001",
           "catalog": "M2M_CATALOG",
           "startTime": "2026-12-27T20:48Z",
@@ -6617,6 +6697,230 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50230/-1",
           "submissionTime": "2026-12-28T01:49Z",
           "versionId": 1
+        },
+        {
+          "activityID": "2026-12-27T23:00:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-27T23:00Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "Faint CME observed to the NW in SOHO LASCO C2, and faintly in LASCO C3 and GOES CCOR-1, not in STEREO A COR2 due to a real-time data gap. The source is likely field line movement beyond the NW limb, observed in SDO AIA 171 starting as early as 2026-12-27T20:49Z with a snap around 2026-12-27T22:04Z. There is an additional small eruption from AR 14594 around approx. N14W75 at 2026-12-27T22:09Z in SDO AIA 171/193, but this does not track as well with the CME direction and eruptive history over the NW limb.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-28T11:30Z",
+              "latitude": 34.0,
+              "longitude": null,
+              "halfAngle": 15.0,
+              "speed": 309.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "SOHO LASCO C2 only plane-of-sky given the uncertain far-side longitude of the observed SDO AIA 171 source.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 6.3,
+              "tilt": null,
+              "submissionTime": "2026-12-28T17:14Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50235/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50234/-1",
+          "submissionTime": "2026-12-28T17:13Z",
+          "versionId": 1
+        },
+        {
+          "activityID": "2026-12-28T01:26:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-28T01:26Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "N16E75",
+          "activeRegionNum": null,
+          "note": "Faint CME observed to the NE in SOHO LASCO C2/C3, GOES CCOR-1, and not in STEREO A COR2 due to a real-time data gap. The source may be an unnumbered active region centered around approx. N16E75, with field line movement in SDO AIA 171/193 starting around 2026-12-27T23:40Z.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-28T11:41Z",
+              "latitude": 27.0,
+              "longitude": -75.0,
+              "halfAngle": 11.0,
+              "speed": 346.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "SWPC_CAT",
+              "note": "SOHO LASCO C2 only 3D analyis using the approximate observed source location around E75, as such parameters may vary slightly.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 5.2,
+              "tilt": null,
+              "submissionTime": "2026-12-28T17:22Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50237/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50236/-1",
+          "submissionTime": "2026-12-28T19:54Z",
+          "versionId": 2
+        },
+        {
+          "activityID": "2026-12-28T02:00:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-28T02:00Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "Faint CME observed to the W in SOHO LASCO C2 and faintly in LASCO C3 and GOES CCOR-1, and not in STEREO A COR2 due to a real-time data gap. No clear source observed beyond potential but weak field line movement over the W limb in GOES SUVI 171 starting around 2026-12-27T23:52Z.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-28T10:34Z",
+              "latitude": -7.0,
+              "longitude": null,
+              "halfAngle": 10.0,
+              "speed": 451.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "SOHO LASCO C2/C3 plane-of-sky given the uncertain far-sided source and no STEREO A COR2 visibility for triangulation.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 7.0,
+              "tilt": null,
+              "submissionTime": "2026-12-28T17:25Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50239/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50238/-1",
+          "submissionTime": "2026-12-28T19:54Z",
+          "versionId": 3
+        },
+        {
+          "activityID": "2026-12-28T12:12:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-28T12:12Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "",
+          "activeRegionNum": null,
+          "note": "Faint CME observed to the W in SOHO LASCO C2 and faintly in LASCO C3 and GOES CCOR-1, and not in STEREO A COR2 due to a real-time data gap. The source is likely far-sided field line movement in SDO AIA 171 over the NW limb starting around 2026-12-28T10:46Z.",
+          "morphologyKeywords": [
+            "Other"
+          ],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines"
+          ],
+          "generalNoteKeywords": [
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-29T01:01Z",
+              "latitude": 32.0,
+              "longitude": null,
+              "halfAngle": 23.0,
+              "speed": 304.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "Plane-of-sky",
+              "note": "SOHO LASCO C2 only plane-of-sky due to the unknown far-sided longitude of the observed source.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 6.5,
+              "tilt": null,
+              "submissionTime": "2026-12-28T18:50Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50243/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50242/-1",
+          "submissionTime": "2026-12-28T19:54Z",
+          "versionId": 2
         }
       ],
       "error": null
