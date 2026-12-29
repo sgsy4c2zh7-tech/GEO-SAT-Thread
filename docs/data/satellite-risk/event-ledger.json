@@ -1,6 +1,6 @@
 {
   "schema_version": "SWIFT-GEO-SAT-EVENT-LEDGER-v0.4",
-  "updated_at": "2026-12-29T13:58:37.395500Z",
+  "updated_at": "2026-12-29T21:34:10.765423Z",
   "events": [
     {
       "issued_at": "2026-12-28T22:26:00Z",
@@ -20,51 +20,119 @@
           "window_start": "2026-12-25T22:26:00Z",
           "window_end": "2026-12-28T22:26:00Z",
           "max_wind_kms": 782.51,
-          "max_kp": 2.33,
+          "max_kp": 2.67,
           "min_bz_nt": -5.12,
-          "n_wind": 2689,
-          "n_kp": 16,
-          "n_bz": 1445
+          "n_wind": 3138,
+          "n_kp": 24,
+          "n_bz": 1751
         },
         "flags": {
           "wind_ge_500": true,
           "kp_ge_5": false,
           "bz_le_minus5": true
         },
-        "association_score_0_100": 42.8,
+        "association_score_0_100": 44.8,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
         "covered": true,
         "at_event": {
-          "kp": null,
-          "bz_nt": null,
-          "wind_kms": null
+          "kp": 2.33,
+          "bz_nt": 3.89,
+          "wind_kms": 390.92
         },
         "windows": {
           "6": {
-            "max_wind_kms": null,
-            "max_kp": null,
-            "min_bz_nt": null,
-            "n_wind": 0,
-            "n_kp": 0,
-            "n_bz": 0
+            "max_wind_kms": 417.52,
+            "max_kp": 2.33,
+            "min_bz_nt": -4.38,
+            "n_wind": 449,
+            "n_kp": 2,
+            "n_bz": 306
           },
           "24": {
             "max_wind_kms": 782.51,
-            "max_kp": null,
-            "min_bz_nt": -3.14,
-            "n_wind": 335,
-            "n_kp": 0,
-            "n_bz": 170
+            "max_kp": 2.67,
+            "min_bz_nt": -4.38,
+            "n_wind": 784,
+            "n_kp": 8,
+            "n_bz": 476
           },
           "72": {
             "max_wind_kms": 782.51,
-            "max_kp": 2.33,
+            "max_kp": 2.67,
             "min_bz_nt": -5.12,
-            "n_wind": 2689,
-            "n_kp": 16,
-            "n_bz": 1445
+            "n_wind": 3138,
+            "n_kp": 24,
+            "n_bz": 1751
+          }
+        },
+        "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
+      }
+    },
+    {
+      "issued_at": "2026-12-28T21:59:00Z",
+      "title": "Product Outage/Anomaly: GOES-19 Downward Shortwave Radiation Full Disk Outage- Issued December 28, 2026 2159Z",
+      "satellites": [
+        "GOES-19"
+      ],
+      "scope": "product/data",
+      "nature": "anomaly/outage",
+      "issue_category": "PRODUCT_DATA",
+      "cause_attribution": "CATEGORY_FROM_PUBLIC_TEXT_NOT_ROOT_CAUSE",
+      "source": "NOAA OSPO satellite messages",
+      "causal_attribution": "NOT ESTABLISHED",
+      "space_weather_72h_before": {
+        "covered": true,
+        "metrics": {
+          "window_start": "2026-12-25T21:59:00Z",
+          "window_end": "2026-12-28T21:59:00Z",
+          "max_wind_kms": 782.51,
+          "max_kp": 2.67,
+          "min_bz_nt": -5.12,
+          "n_wind": 3084,
+          "n_kp": 24,
+          "n_bz": 1724
+        },
+        "flags": {
+          "wind_ge_500": true,
+          "kp_ge_5": false,
+          "bz_le_minus5": true
+        },
+        "association_score_0_100": 44.8,
+        "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
+      },
+      "space_weather_windows": {
+        "covered": true,
+        "at_event": {
+          "kp": 2.33,
+          "bz_nt": 4.26,
+          "wind_kms": 383.6
+        },
+        "windows": {
+          "6": {
+            "max_wind_kms": 417.52,
+            "max_kp": 2.33,
+            "min_bz_nt": -4.38,
+            "n_wind": 395,
+            "n_kp": 2,
+            "n_bz": 279
+          },
+          "24": {
+            "max_wind_kms": 782.51,
+            "max_kp": 2.67,
+            "min_bz_nt": -4.38,
+            "n_wind": 784,
+            "n_kp": 8,
+            "n_bz": 476
+          },
+          "72": {
+            "max_wind_kms": 782.51,
+            "max_kp": 2.67,
+            "min_bz_nt": -5.12,
+            "n_wind": 3084,
+            "n_kp": 24,
+            "n_bz": 1724
           }
         },
         "interpretation": "Descriptive co-occurrence only; causal attribution is not automatic."
@@ -91,7 +159,7 @@
           "max_kp": 3.33,
           "min_bz_nt": -5.12,
           "n_wind": 2689,
-          "n_kp": 22,
+          "n_kp": 24,
           "n_bz": 1445
         },
         "flags": {
@@ -105,17 +173,17 @@
       "space_weather_windows": {
         "covered": true,
         "at_event": {
-          "kp": null,
+          "kp": 0.67,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": 782.51,
-            "max_kp": null,
+            "max_kp": 1.33,
             "min_bz_nt": -1.04,
             "n_wind": 173,
-            "n_kp": 0,
+            "n_kp": 2,
             "n_bz": 89
           },
           "24": {
@@ -123,7 +191,7 @@
             "max_kp": 2.0,
             "min_bz_nt": -5.12,
             "n_wind": 2149,
-            "n_kp": 6,
+            "n_kp": 8,
             "n_bz": 1175
           },
           "72": {
@@ -131,7 +199,7 @@
             "max_kp": 3.33,
             "min_bz_nt": -5.12,
             "n_wind": 2689,
-            "n_kp": 22,
+            "n_kp": 24,
             "n_bz": 1445
           }
         },
@@ -4715,10 +4783,10 @@
           "window_start": "2026-06-30T12:54:00Z",
           "window_end": "2026-07-03T12:54:00Z",
           "max_wind_kms": null,
-          "max_kp": 3.33,
+          "max_kp": 2.33,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 20,
+          "n_kp": 7,
           "n_bz": 0
         },
         "flags": {
@@ -4726,7 +4794,7 @@
           "kp_ge_5": false,
           "bz_le_minus5": false
         },
-        "association_score_0_100": 7.8,
+        "association_score_0_100": 1.9,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
@@ -4750,15 +4818,15 @@
             "max_kp": 2.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 8,
+            "n_kp": 7,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": 2.33,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 20,
+            "n_kp": 7,
             "n_bz": 0
           }
         },
@@ -4778,15 +4846,15 @@
       "source": "NOAA OSPO satellite messages",
       "causal_attribution": "NOT ESTABLISHED",
       "space_weather_72h_before": {
-        "covered": true,
+        "covered": false,
         "metrics": {
           "window_start": "2026-06-28T20:45:00Z",
           "window_end": "2026-07-01T20:45:00Z",
           "max_wind_kms": null,
-          "max_kp": 3.33,
+          "max_kp": null,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 6,
+          "n_kp": 0,
           "n_bz": 0
         },
         "flags": {
@@ -4794,39 +4862,39 @@
           "kp_ge_5": false,
           "bz_le_minus5": false
         },
-        "association_score_0_100": 7.8,
+        "association_score_0_100": 0.0,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
-        "covered": true,
+        "covered": false,
         "at_event": {
-          "kp": 2.0,
+          "kp": null,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": null,
-            "max_kp": 2.67,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 2,
+            "n_kp": 0,
             "n_bz": 0
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           }
         },
@@ -4846,15 +4914,15 @@
       "source": "NOAA OSPO satellite messages",
       "causal_attribution": "NOT ESTABLISHED",
       "space_weather_72h_before": {
-        "covered": true,
+        "covered": false,
         "metrics": {
           "window_start": "2026-06-28T20:05:00Z",
           "window_end": "2026-07-01T20:05:00Z",
           "max_wind_kms": null,
-          "max_kp": 3.33,
+          "max_kp": null,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 6,
+          "n_kp": 0,
           "n_bz": 0
         },
         "flags": {
@@ -4862,39 +4930,39 @@
           "kp_ge_5": false,
           "bz_le_minus5": false
         },
-        "association_score_0_100": 7.8,
+        "association_score_0_100": 0.0,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
-        "covered": true,
+        "covered": false,
         "at_event": {
-          "kp": 2.0,
+          "kp": null,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": null,
-            "max_kp": 2.67,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 2,
+            "n_kp": 0,
             "n_bz": 0
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           }
         },
@@ -4914,15 +4982,15 @@
       "source": "NOAA OSPO satellite messages",
       "causal_attribution": "NOT ESTABLISHED",
       "space_weather_72h_before": {
-        "covered": true,
+        "covered": false,
         "metrics": {
           "window_start": "2026-06-28T19:32:00Z",
           "window_end": "2026-07-01T19:32:00Z",
           "max_wind_kms": null,
-          "max_kp": 3.33,
+          "max_kp": null,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 6,
+          "n_kp": 0,
           "n_bz": 0
         },
         "flags": {
@@ -4930,39 +4998,39 @@
           "kp_ge_5": false,
           "bz_le_minus5": false
         },
-        "association_score_0_100": 7.8,
+        "association_score_0_100": 0.0,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
-        "covered": true,
+        "covered": false,
         "at_event": {
-          "kp": 2.0,
+          "kp": null,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": null,
-            "max_kp": 2.67,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 2,
+            "n_kp": 0,
             "n_bz": 0
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           }
         },
@@ -4982,15 +5050,15 @@
       "source": "NOAA OSPO satellite messages",
       "causal_attribution": "NOT ESTABLISHED",
       "space_weather_72h_before": {
-        "covered": true,
+        "covered": false,
         "metrics": {
           "window_start": "2026-06-28T19:12:00Z",
           "window_end": "2026-07-01T19:12:00Z",
           "max_wind_kms": null,
-          "max_kp": 3.33,
+          "max_kp": null,
           "min_bz_nt": null,
           "n_wind": 0,
-          "n_kp": 6,
+          "n_kp": 0,
           "n_bz": 0
         },
         "flags": {
@@ -4998,39 +5066,39 @@
           "kp_ge_5": false,
           "bz_le_minus5": false
         },
-        "association_score_0_100": 7.8,
+        "association_score_0_100": 0.0,
         "interpretation": "Descriptive 72 h pre-event environment only; does not establish that space weather caused the anomaly."
       },
       "space_weather_windows": {
-        "covered": true,
+        "covered": false,
         "at_event": {
-          "kp": 2.67,
+          "kp": null,
           "bz_nt": null,
           "wind_kms": null
         },
         "windows": {
           "6": {
             "max_wind_kms": null,
-            "max_kp": 2.67,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 2,
+            "n_kp": 0,
             "n_bz": 0
           },
           "24": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           },
           "72": {
             "max_wind_kms": null,
-            "max_kp": 3.33,
+            "max_kp": null,
             "min_bz_nt": null,
             "n_wind": 0,
-            "n_kp": 6,
+            "n_kp": 0,
             "n_bz": 0
           }
         },
