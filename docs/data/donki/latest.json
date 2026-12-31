@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:08:10.533822+00:00",
-  "stamp": "2026-12-31T1400Z",
+  "generated_at": "2026-12-31T21:15:32.852982+00:00",
+  "stamp": "2026-12-31T2100Z",
   "source": "NASA DONKI",
   "startDate": "2026-12-17",
   "endDate": "2026-12-31",
@@ -9,12 +9,12 @@
   "max_files": 130,
   "schedule": "every 3 hours",
   "any_ok": true,
-  "total_count": 114,
+  "total_count": 116,
   "sources": {
     "cmeAnalysis": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CMEAnalysis?startDate=2026-12-17&endDate=2026-12-31&api_key=NASA_API_KEY",
-      "count": 42,
+      "count": 43,
       "data": [
         {
           "catalog": "M2M_CATALOG",
@@ -1023,6 +1023,30 @@
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50287/-1",
           "submissionTime": "2026-12-31T01:32Z",
           "versionId": 1
+        },
+        {
+          "catalog": "M2M_CATALOG",
+          "isMostAccurate": true,
+          "time21_5": "2026-12-31T16:17Z",
+          "latitude": 40.0,
+          "longitude": -26.0,
+          "halfAngle": 16.0,
+          "speed": 308.0,
+          "type": "S",
+          "associatedCMEID": "2026-12-31T05:12:00-CME-001",
+          "associatedCMEstartTime": "2026-12-31T05:12Z",
+          "associatedCMELink": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50289/-1",
+          "featureCode": "LE",
+          "dataLevel": "0",
+          "measurementTechnique": "SWPC_CAT",
+          "imageType": "running difference",
+          "tilt": null,
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 9.2,
+          "note": "Measurement based on approximate source location and best fit in SOHO LASCO C2/C3 and GOES CCOR-1.",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50290/-1",
+          "submissionTime": "2026-12-31T14:26Z",
+          "versionId": 1
         }
       ],
       "error": null
@@ -1030,7 +1054,7 @@
     "cme": {
       "ok": true,
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2026-12-17&endDate=2026-12-31&api_key=NASA_API_KEY",
-      "count": 72,
+      "count": 73,
       "data": [
         {
           "activityID": "2026-12-17T02:53:00-CME-001",
@@ -6566,6 +6590,11 @@
               "messageID": "20261229-AL-001",
               "messageIssueTime": "2026-12-29T21:50Z",
               "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50258/1"
+            },
+            {
+              "messageID": "20261231-AL-001",
+              "messageIssueTime": "2026-12-31T17:50Z",
+              "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/50291/1"
             }
           ],
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50255/-1",
@@ -7313,6 +7342,62 @@
           "sentNotifications": null,
           "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50286/-1",
           "submissionTime": "2026-12-31T01:28Z",
+          "versionId": 1
+        },
+        {
+          "activityID": "2026-12-31T05:12:00-CME-001",
+          "catalog": "M2M_CATALOG",
+          "startTime": "2026-12-31T05:12Z",
+          "instruments": [
+            {
+              "displayName": "SOHO: LASCO/C2"
+            },
+            {
+              "displayName": "SOHO: LASCO/C3"
+            },
+            {
+              "displayName": "GOES: CCOR-1"
+            }
+          ],
+          "sourceLocation": "N20E35",
+          "activeRegionNum": 14602,
+          "note": "Faint CME first seen to the NE by SOHO LASCO C2 beginning at 2026-12-31T05:12Z, as well as by SOHO LASCO C3 and GOES CCOR-1 in later frames. This CME is not seen in STEREO A COR2 due to an outage. The source of this event is a small eruption of field line opening seen originating from Active Region 14602 (N20E35) beginning at approx. 2026-12-31T04:34Z as seen in SDO AIA 171/193.",
+          "morphologyKeywords": [],
+          "sourceSignatureKeywords": [
+            "Moving/Opening field lines",
+            "Brightening"
+          ],
+          "generalNoteKeywords": [
+            "Likely deflection of the event within the FOV",
+            "Faint event; may affect type assignment",
+            "Data gap"
+          ],
+          "cmeAnalyses": [
+            {
+              "isMostAccurate": true,
+              "levelOfData": 0,
+              "time21_5": "2026-12-31T16:17Z",
+              "latitude": 40.0,
+              "longitude": -26.0,
+              "halfAngle": 16.0,
+              "speed": 308.0,
+              "type": "S",
+              "featureCode": "LE",
+              "imageType": "running difference",
+              "measurementTechnique": "SWPC_CAT",
+              "note": "Measurement based on approximate source location and best fit in SOHO LASCO C2/C3 and GOES CCOR-1.",
+              "minorHalfWidth": null,
+              "speedMeasuredAtHeight": 9.2,
+              "tilt": null,
+              "submissionTime": "2026-12-31T14:26Z",
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/50290/-1",
+              "enlilList": []
+            }
+          ],
+          "linkedEvents": null,
+          "sentNotifications": null,
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/50289/-1",
+          "submissionTime": "2026-12-31T14:21Z",
           "versionId": 1
         }
       ],
